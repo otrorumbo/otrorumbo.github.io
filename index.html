@@ -260,6 +260,8 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 </div>
 <form id="f" novalidate>
 <label for="nombre">Tu nombre<input id="nombre" name="nombre" autocomplete="name" required></label>
+<label for="correo">Correo<input id="correo" name="correo" type="email" autocomplete="email" inputmode="email" placeholder="tu@correo.com"></label>
+<label for="pais">País y ciudad<input id="pais" name="pais" autocomplete="country-name" placeholder="p. ej. México, CDMX"></label>
 <label for="perfil">¿Qué describe mejor tu momento?
 <select id="perfil" name="perfil">
 <option>Tengo varios intereses y no sé cuál priorizar</option>
@@ -268,13 +270,14 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 <option>Quiero emprender sin perder mi carrera</option>
 <option>Otro</option>
 </select></label>
-<label for="freno">¿Qué te frena hoy?<textarea id="freno" name="freno" placeholder="En una o dos frases"></textarea></label>
-<fieldset><legend>Después del piloto, ¿pagarías por un programa así?</legend>
-<div class="opts">
-<label><input type="radio" id="p1" name="paga" value="Sí" checked>Sí</label>
-<label><input type="radio" id="p2" name="paga" value="Tal vez">Tal vez</label>
-<label><input type="radio" id="p3" name="paga" value="No">No</label>
-</div></fieldset>
+<label for="freno">¿Qué decisión de carrera quieres resolver?<textarea id="freno" name="freno" placeholder="En una o dos frases"></textarea></label>
+<label for="origen">¿Cómo te enteraste de Otro Rumbo?
+<select id="origen" name="origen">
+<option>LinkedIn</option>
+<option>Me lo recomendaron</option>
+<option>Instagram u otra red</option>
+<option>Otro</option>
+</select></label>
 <label class="ck" for="acepto"><input type="checkbox" id="acepto" name="acepto"><span>Leí y acepto el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad y los términos</a>.</span></label>
 <button class="btn" type="submit" id="send">Quiero mi lugar</button>
 <div id="ok" role="status"></div>
@@ -310,7 +313,9 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
     const n = f.nombre.value.trim();
     if (!n) { f.nombre.focus(); say('Escribe tu nombre para continuar.'); return; }
     if (!f.acepto.checked) { f.acepto.focus(); say('Para continuar, acepta el aviso de privacidad.'); return; }
-    const txt = `Hola Oscar, soy ${n}. Quiero un lugar en el piloto de Otro Rumbo.\nMi momento: ${f.perfil.value}\nLo que me frena: ${f.freno.value.trim() || '—'}\n¿Pagaría después del piloto?: ${f.paga.value}`;
+    const mail = f.correo.value.trim();
+    if (mail && !f.correo.checkValidity()) { f.correo.focus(); say('Revisa tu correo, parece incompleto.'); return; }
+    const txt = `Hola Oscar, soy ${n}. Quiero un lugar en el piloto de Otro Rumbo.\nCorreo: ${mail || '—'}\nPaís y ciudad: ${f.pais.value.trim() || '—'}\nMi momento: ${f.perfil.value}\nLo que quiero resolver: ${f.freno.value.trim() || '—'}\nMe enteré por: ${f.origen.value}`;
     if (WA) {
       const a = document.createElement('a');
       a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt);
