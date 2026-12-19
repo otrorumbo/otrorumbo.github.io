@@ -73,7 +73,7 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,text
 .fit ul{margin:0;padding-left:20px;display:grid;gap:8px;color:var(--soft)}
 .me{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
 @media(min-width:900px){.me{grid-template-columns:260px minmax(0,1fr)}}
-.photo{width:min(260px,70vw);aspect-ratio:1;border-radius:50%;background:var(--co);display:grid;place-items:center;color:#fff;font:800 72px Archivo,sans-serif;box-shadow:12px 12px 0 var(--cor)}
+.photo{width:min(260px,70vw);aspect-ratio:1;border-radius:50%;object-fit:cover;background:var(--co);box-shadow:12px 12px 0 var(--cor);display:block}
 .facts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:18px}
 .facts div{border-left:4px solid var(--cor);padding:4px 0 4px 14px}
 .facts b{display:block;font:800 17px Archivo,sans-serif}
@@ -204,7 +204,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 
 <section class="band" id="quien">
 <div class="wrap me">
-<div class="photo" aria-label="Foto de Oscar">OM</div>
+<img class="photo" src="oscar.jpg" width="499" height="505" alt="Oscar Martínez, sonriendo, con traje oscuro y corbata gris">
 <div>
 <h2>Hola, soy Oscar</h2>
 <p>Mi carrera tampoco fue una escalera. Estudié ingeniería biotecnológica, fundé Celal-Mex en México, emprendí con Fungívora, Enactus e iGEM, trabajé en estrategia en Nestlé y hoy hago la maestría en Technology Innovation and Entrepreneurship en KAUST, en Arabia Saudita, mientras construyo CitruScan.</p>
