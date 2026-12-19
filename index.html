@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Beyond the Ladder</title>
+<title>Otro Rumbo</title>
 <meta name="claude:search" content="Landing page de un programa de mentoría de carrera para profesionales multidisciplinarios con trayectorias no lineales. Presenta el método PATHFINDER de 4 sesiones, credenciales del mentor, lo que te llevas y un piloto gratuito para los primeros 5 registros, con un formulario que arma un mensaje de WhatsApp y un aviso de privacidad. Diseño en azul cobalto y blanco con acento coral e ilustración de caminos que se abren desde una escalera.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3fc4'/%3E%3Cpath d='M20 56V22M36 56V22' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M20 47h16M20 37h16M20 27h16' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M36 22c0-8 6-12 14-12' fill='none' stroke='%23ff6a3d' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='51' cy='10' r='5' fill='%23ff6a3d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -110,7 +110,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 <body>
 
 <nav><div class="wrap">
-<a class="brand" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3fc4"/><path d="M20 56V22M36 56V22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M20 47h16M20 37h16M20 27h16" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M36 22c0-8 6-12 14-12" fill="none" stroke="#ff6a3d" stroke-width="5" stroke-linecap="round"/><circle cx="51" cy="10" r="5" fill="#ff6a3d"/></svg><span>Beyond <em>the</em> Ladder</span></a>
+<a class="brand" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3fc4"/><path d="M20 56V22M36 56V22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M20 47h16M20 37h16M20 27h16" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M36 22c0-8 6-12 14-12" fill="none" stroke="#ff6a3d" stroke-width="5" stroke-linecap="round"/><circle cx="51" cy="10" r="5" fill="#ff6a3d"/></svg><span><em>Otro</em> Rumbo</span></a>
 <a class="lk" href="#metodo">Método</a><a class="lk" href="#quien">Quién soy</a><a class="lk" href="#preguntas">Preguntas</a><a class="btn" href="#aplica">Aplicar</a>
 </div></nav>
 
@@ -272,7 +272,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
 </div>
 </section>
 
-<footer class="band"><div class="wrap"><span>Beyond the Ladder · mentoría para carreras no lineales</span><a href="privacidad.html">Aviso de privacidad</a><a href="#aplica">Aparta tu lugar</a></div></footer>
+<footer class="band"><div class="wrap"><span>Otro Rumbo · mentoría para carreras no lineales</span><a href="privacidad.html">Aviso de privacidad</a><a href="#aplica">Aparta tu lugar</a></div></footer>
 
 <script>
 {
@@ -284,7 +284,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
     const n = f.nombre.value.trim();
     if (!n) { f.nombre.focus(); say('Escribe tu nombre para continuar.'); return; }
     if (!f.acepto.checked) { f.acepto.focus(); say('Para continuar, acepta el aviso de privacidad.'); return; }
-    const txt = `Hola Oscar, soy ${n}. Quiero un lugar en el piloto de Beyond the Ladder.\nMi momento: ${f.perfil.value}\nLo que me frena: ${f.freno.value.trim() || '—'}\n¿Pagaría después del piloto?: ${f.paga.value}`;
+    const txt = `Hola Oscar, soy ${n}. Quiero un lugar en el piloto de Otro Rumbo.\nMi momento: ${f.perfil.value}\nLo que me frena: ${f.freno.value.trim() || '—'}\n¿Pagaría después del piloto?: ${f.paga.value}`;
     if (WA) {
       const a = document.createElement('a');
       a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt);
