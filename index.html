@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Ladder</title>
+<meta name="claude:search" content="Landing page de un programa de mentoría de carrera para profesionales multidisciplinarios con trayectorias no lineales. Presenta el método PATHFINDER de 4 sesiones, credenciales del mentor, lo que te llevas y un piloto gratuito para los primeros 5 registros, con un formulario que arma un mensaje de WhatsApp y un aviso de privacidad. Diseño en azul cobalto y blanco con acento coral e ilustración de caminos que se abren desde una escalera.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3fc4'/%3E%3Cpath d='M20 56V22M36 56V22' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M20 47h16M20 37h16M20 27h16' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M36 22c0-8 6-12 14-12' fill='none' stroke='%23ff6a3d' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='51' cy='10' r='5' fill='%23ff6a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1330);--sky:light-dark(#eef2ff,#151c45);--card:light-dark(#ffffff,#1a2252);--ink:light-dark(#121a3a,#eef1ff);--soft:light-dark(#4a5373,#b9c1e6);--line:light-dark(#dde3f5,#2c3670);--co:#1f3fc4;--co2:#16309c;--cor:#ff6a3d;--teal:#2bb3a6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.07;margin:0 0 .5em}
+h1{font-size:clamp(32px,7.4vw,54px)}h2{font-size:clamp(26px,5.4vw,40px)}h3{font-size:19px;line-height:1.25}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding:clamp(44px,8vw,92px) max(5vw,18px)}
+.wrap{max-width:1160px;margin:0 auto}
+nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,18px)}
+nav .wrap{display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;white-space:nowrap}
+.brand svg{width:34px;height:34px;flex:none}
+.brand span{font:800 17px Archivo,sans-serif}.brand em{font-style:normal;font-weight:500}
+nav .lk{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--soft)}
+@media(min-width:760px){nav .lk{display:inline}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:12px;background:var(--cor);color:#fff;font:700 17px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{filter:brightness(1.05)}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--cor);outline-offset:3px}
+.hero{background:var(--co);color:#fff;padding-bottom:0}
+.hero .wrap{display:grid;gap:8px}
+.hero p{font-size:clamp(18px,2.4vw,20px);color:#dfe5ff}
+.tag{display:inline-block;background:rgba(255,255,255,.14);border-radius:8px;padding:6px 12px;font-weight:600;font-size:14px;margin-bottom:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px}
+.art{margin:28px calc(-1*max(5vw,18px)) 0}
+.art svg{display:block;width:100%;height:auto}
+@media(min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:48px}.hero{padding-bottom:clamp(44px,6vw,80px)}.art{margin:0}.art svg{border-radius:20px}}
+.creds{background:var(--co2);color:#fff;padding:18px max(5vw,18px)}
+.creds .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:center}
+.creds span{font-weight:600;font-size:15px;opacity:.95}
+.creds b{font:800 15px Archivo,sans-serif}
+.sky{background:var(--sky)}
+.feel{display:grid;gap:12px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){.feel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.feel{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.feel div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;font-weight:600;font-size:17px;line-height:1.4}
+.feel div::before{content:"“";display:block;font:800 40px/0.8 Archivo,sans-serif;color:var(--cor);margin-bottom:6px}
+.feel .yes{background:var(--co);color:#fff;border-color:var(--co)}.feel .yes::before{content:"→";color:#fff}
+.get{display:grid;gap:14px;margin-top:24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.get{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.get div{border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start}
+.get svg{width:48px;height:48px}
+.get p{margin:0;color:var(--soft);font-size:16px}
+.blue{background:var(--co);color:#fff}.blue p{color:#dfe5ff}
+.road{list-style:none;margin:26px 0 0;padding:0;display:grid}
+.road li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding-bottom:26px;position:relative}
+.road li::before{content:"";position:absolute;left:23px;top:50px;bottom:0;width:6px;border-radius:6px;background:rgba(255,255,255,.25)}
+.road li:last-child::before{display:none}
+.road i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:800 20px Archivo,sans-serif;font-style:normal;background:#fff;color:var(--co)}
+.road li:last-child i{background:var(--cor);color:#fff}
+.road small{font-weight:700;color:#bcc8ff}
+.road p{margin:4px 0 0}
+@media(min-width:900px){.road{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.road li{grid-template-columns:minmax(0,1fr);padding:0}.road li::before{left:52px;right:-20px;top:23px;bottom:auto;width:auto;height:6px}}
+.fit{display:grid;gap:16px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.fit{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fit div{background:var(--card);border-radius:16px;padding:22px;border:1px solid var(--line)}
+.fit ul{margin:0;padding-left:20px;display:grid;gap:8px;color:var(--soft)}
+.me{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media(min-width:900px){.me{grid-template-columns:260px minmax(0,1fr)}}
+.photo{width:min(260px,70vw);aspect-ratio:1;border-radius:50%;background:var(--co);display:grid;place-items:center;color:#fff;font:800 72px Archivo,sans-serif;box-shadow:12px 12px 0 var(--cor)}
+.facts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:18px}
+.facts div{border-left:4px solid var(--cor);padding:4px 0 4px 14px}
+.facts b{display:block;font:800 17px Archivo,sans-serif}
+.facts span{color:var(--soft);font-size:15px}
+.seats{display:flex;gap:10px;margin:6px 0 18px}
+.seats span{width:40px;height:40px;border-radius:50%;border:3px solid #fff;background:transparent}
+.seats span:first-child{background:var(--cor);border-color:var(--cor)}
+.apply{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.apply{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+form{background:var(--card);color:var(--ink);border-radius:20px;padding:clamp(20px,4vw,32px);display:grid;gap:16px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:600;font-size:15px;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;gap:8px;font-weight:500;border:1.5px solid var(--line);border-radius:10px;padding:0 16px;min-height:46px;cursor:pointer}
+.opts input,.ck input{width:20px;height:20px;min-height:0;accent-color:var(--cor);flex:none}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px}
+#ok{display:none;background:var(--sky);border-radius:10px;padding:14px 16px;font-size:15px}
+#ok.on{display:block}
+#msg{white-space:pre-wrap;font-size:14px;color:var(--soft);margin:8px 0 0}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-weight:700;font-size:18px;cursor:pointer;min-height:32px}
+details p{margin:10px 0 0;color:var(--soft)}
+.legal h3{margin-top:28px}
+.legal p,.legal li{color:var(--soft);font-size:16px}
+.legal ul{padding-left:20px}
+.blank{border-bottom:2px dashed var(--cor);color:var(--ink);font-weight:600}
+footer{background:var(--co2);color:#dfe5ff;font-size:15px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+<a class="brand" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3fc4"/><path d="M20 56V22M36 56V22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M20 47h16M20 37h16M20 27h16" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M36 22c0-8 6-12 14-12" fill="none" stroke="#ff6a3d" stroke-width="5" stroke-linecap="round"/><circle cx="51" cy="10" r="5" fill="#ff6a3d"/></svg><span>Beyond <em>the</em> Ladder</span></a>
+<a class="lk" href="#metodo">Método</a><a class="lk" href="#quien">Quién soy</a><a class="lk" href="#preguntas">Preguntas</a><a class="btn" href="#aplica">Aplicar</a>
+</div></nav>
+
+<header class="hero band">
+<div class="wrap">
+<div>
+<span class="tag">Mentoría para carreras no lineales · Piloto gratis para 5 personas</span>
+<h1>Tu carrera no es una escalera. Es un camino que puedes diseñar.</h1>
+<p>Si tienes muchos intereses y no encajas en un solo camino, en 4 sesiones conviertes tu trayectoria en tres opciones claras de carrera y un plan de 90 días para probar una.</p>
+<div class="cta"><a class="btn" href="#aplica">Aparta tu lugar</a><a class="btn line" href="#metodo">Ver el método</a></div>
+</div>
+<div class="art">
+<svg viewBox="0 0 440 360" role="img" aria-label="Una escalera de la que salen varios caminos en curva hacia distintos destinos, y una persona que camina hacia uno de ellos">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d4fe0"/><stop offset="1" stop-color="#1f3fc4"/></linearGradient></defs>
+<rect width="440" height="360" fill="url(#sk)"/>
+<circle cx="196" cy="50" r="28" fill="#ff6a3d" opacity=".85"/>
+<path d="M0 300c80-26 160 8 240-10s140-30 200-14v84H0z" fill="#16309c"/>
+<g fill="none" stroke-linecap="round">
+<path d="M150 300C150 200 120 150 60 90" stroke="#0e2378" stroke-width="22" transform="translate(3 6)"/>
+<path d="M150 300C150 200 120 150 60 90" stroke="#2bb3a6" stroke-width="18"/>
+<path d="M150 300C160 190 240 180 260 110S330 60 380 70" stroke="#0e2378" stroke-width="22" transform="translate(3 6)"/>
+<path d="M150 300C160 190 240 180 260 110S330 60 380 70" stroke="#ff6a3d" stroke-width="18"/>
+<path d="M150 300C170 230 300 250 330 200S400 160 430 170" stroke="#0e2378" stroke-width="22" transform="translate(3 6)"/>
+<path d="M150 300C170 230 300 250 330 200S400 160 430 170" stroke="#ffffff" stroke-width="18"/>
+</g>
+<g stroke="#c9d3ff" stroke-width="6" stroke-linecap="round" opacity=".9">
+<path d="M126 360V250M174 360V250"/><path d="M126 340h48M126 312h48M126 284h48M126 258h48" stroke-width="5"/>
+</g>
+<circle cx="60" cy="90" r="9" fill="#fff"/><circle cx="380" cy="70" r="9" fill="#fff"/><circle cx="430" cy="170" r="9" fill="#ff6a3d"/>
+<g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#fff">
+<text x="24" y="72">Emprender</text><text x="300" y="44">Nueva industria</text><text x="318" y="150">Rol híbrido</text>
+</g>
+<g transform="translate(232 196)">
+<path d="M6 34l-8 30h7l7-22 6 22h7l-7-30z" fill="#0e2378"/>
+<path d="M0 8c2-8 18-9 21 0l3 28H-2z" fill="#fff"/>
+<circle cx="10" cy="-2" r="8" fill="#8a4b2a"/>
+<path d="M2 -4c0-8 14-9 16 0-5-2-11-2-16 0z" fill="#121a3a"/>
+</g>
+</svg>
+</div>
+</div>
+</header>
+
+<div class="creds"><div class="wrap">
+<span><b>MSc</b> Technology Innovation &amp; Entrepreneurship, KAUST</span>
+<span><b>Ex</b> estrategia en Nestlé</span>
+<span><b>Founder</b> Celal-Mex</span>
+<span><b>Equipo</b> CitruScan</span>
+</div></div>
+
+<section class="band" id="problema">
+<div class="wrap">
+<h2>¿Te suena alguna?</h2>
+<p>Te dijeron que eligieras una sola cosa. Pero tu valor está en la combinación.</p>
+<div class="feel">
+<div>Tengo demasiados intereses y no sé cuál priorizar.</div>
+<div>Estudié una cosa y quiero trabajar en otra.</div>
+<div>Mi CV no refleja todo lo que puedo aportar.</div>
+<div>Quiero reinventarme sin tirar lo que ya construí.</div>
+<div>No conozco a nadie con la carrera que yo quiero.</div>
+<div class="yes">Si dijiste que sí a una, este programa es para ti.</div>
+</div>
+</div>
+</section>
+
+<section class="band sky" id="resultado">
+<div class="wrap">
+<h2>Lo que te llevas</h2>
+<p>No son horas de plática: sales con decisiones y un documento que puedes volver a abrir cada vez que dudes.</p>
+<div class="get">
+<div><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#1f3fc4"/><path d="M14 25l7 7 13-15" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><h3>Claridad sobre quién eres</h3><p>Tus fortalezas, lo que te da energía y los patrones que se repiten en tu historia.</p></span></div>
+<div><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#1f3fc4"/><path d="M14 36V24c0-6 4-10 10-10M24 14c6 0 10 4 10 10" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><circle cx="34" cy="30" r="4" fill="#ff6a3d"/></svg><span><h3>Tres escenarios de carrera</h3><p>Futuros posibles que combinan tus intereses, con lo que te falta para llegar a cada uno.</p></span></div>
+<div><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#1f3fc4"/><path d="M14 16h20M14 24h20M14 32h11" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg><span><h3>Un plan de 90 días</h3><p>Experimentos baratos para probar un escenario antes de renunciar o invertir en otra maestría.</p></span></div>
+<div><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#ff6a3d"/><rect x="15" y="11" width="18" height="26" rx="3" fill="#fff"/><path d="M19 18h10M19 24h10M19 30h6" stroke="#ff6a3d" stroke-width="3" stroke-linecap="round"/></svg><span><h3>Tu Career Blueprint</h3><p>Mapa de identidad, portafolio de capacidades, mapa de oportunidades, escenarios y plan.</p></span></div>
+</div>
+</div>
+</section>
+
+<section class="band blue" id="metodo">
+<div class="wrap">
+<h2>El método PATHFINDER</h2>
+<p>4 sesiones de 60 a 75 minutos por videollamada, una por semana.</p>
+<ol class="road">
+<li><i>1</i><div><small>Discover</small><h3>¿Quién eres más allá de tu puesto?</h3><p>Tu historia, tus motivaciones y tus fortalezas.</p></div></li>
+<li><i>2</i><div><small>Decode</small><h3>¿Qué sabes hacer y cómo se combina?</h3><p>Habilidades transferibles y combinaciones únicas.</p></div></li>
+<li><i>3</i><div><small>Explore</small><h3>¿Qué futuros podrías construir?</h3><p>Tres escenarios y lo que falta para cada uno.</p></div></li>
+<li><i>4</i><div><small>Design</small><h3>¿Cómo empiezas?</h3><p>Tu Blueprint y tus primeros experimentos.</p></div></li>
+</ol>
+</div>
+</section>
+
+<section class="band" id="quien">
+<div class="wrap me">
+<div class="photo" aria-label="Foto de Oscar">OM</div>
+<div>
+<h2>Hola, soy Oscar</h2>
+<p>Mi carrera tampoco fue una escalera. Estudié ingeniería biotecnológica, fundé Celal-Mex en México, emprendí con Fungívora, Enactus e iGEM, trabajé en estrategia en Nestlé y hoy hago la maestría en Technology Innovation and Entrepreneurship en KAUST, en Arabia Saudita, mientras construyo CitruScan.</p>
+<p>Durante años eso parecía falta de rumbo. Hoy es mi ventaja, y el método que uso para decidir es el que te enseño.</p>
+<div class="facts">
+<div><b>Ciencia</b><span>Ingeniería biotecnológica, iGEM</span></div>
+<div><b>Corporativo</b><span>Estrategia en Nestlé</span></div>
+<div><b>Emprendimiento</b><span>Celal-Mex, Fungívora, Enactus, CitruScan</span></div>
+<div><b>Academia internacional</b><span>MSc en KAUST</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band sky" id="para-quien">
+<div class="wrap">
+<h2>¿Es para ti?</h2>
+<div class="fit">
+<div><h3>Sí, si…</h3><ul><li>Tienes entre 23 y 35 años y experiencia en más de un área.</li><li>Quieres un siguiente paso que junte tus intereses en vez de elegir uno.</li><li>Estás dispuesto a probar cosas pequeñas antes de decidir.</li></ul></div>
+<div><h3>No, si…</h3><ul><li>Buscas que alguien te consiga trabajo o revise solo tu CV.</li><li>Necesitas apoyo de salud mental: ahí lo indicado es un profesional.</li><li>Quieres una respuesta en una sola sesión.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band blue" id="aplica">
+<div class="wrap apply">
+<div>
+<h2>Solo 5 lugares, por orden de registro</h2>
+<div class="seats" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+<p>El piloto es gratis para las primeras 5 personas que se registren. A cambio te pido feedback honesto y medir tu claridad antes y después.</p>
+<p>Al enviar se abre WhatsApp con tu mensaje listo. Te confirmo si alcanzaste lugar y agendamos una llamada de 30 minutos para ver si el programa encaja contigo. Si ya se llenó, quedas en lista de espera para la siguiente generación.</p>
+</div>
+<form id="f" novalidate>
+<label for="nombre">Tu nombre<input id="nombre" name="nombre" autocomplete="name" required></label>
+<label for="perfil">¿Qué describe mejor tu momento?
+<select id="perfil" name="perfil">
+<option>Tengo varios intereses y no sé cuál priorizar</option>
+<option>Quiero cambiar de área o industria</option>
+<option>Estoy por terminar estudios y no sé qué sigue</option>
+<option>Quiero emprender sin perder mi carrera</option>
+<option>Otro</option>
+</select></label>
+<label for="freno">¿Qué te frena hoy?<textarea id="freno" name="freno" placeholder="En una o dos frases"></textarea></label>
+<fieldset><legend>Después del piloto, ¿pagarías por un programa así?</legend>
+<div class="opts">
+<label><input type="radio" id="p1" name="paga" value="Sí" checked>Sí</label>
+<label><input type="radio" id="p2" name="paga" value="Tal vez">Tal vez</label>
+<label><input type="radio" id="p3" name="paga" value="No">No</label>
+</div></fieldset>
+<label class="ck" for="acepto"><input type="checkbox" id="acepto" name="acepto"><span>Leí y acepto el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad y los términos</a>.</span></label>
+<button class="btn" type="submit" id="send">Quiero mi lugar</button>
+<div id="ok" role="status"></div>
+</form>
+</div>
+</section>
+
+<section class="band" id="preguntas">
+<div class="wrap">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿De verdad es gratis?</summary><p>Sí, para los primeros 5 registros. Después el programa tendrá precio, y las personas del piloto me ayudarán a definirlo.</p></details>
+<details><summary>¿Cuánto tiempo necesito?</summary><p>Unas 5 horas en total: 4 sesiones de 60 a 75 minutos, una por semana, más pequeños ejercicios entre sesiones.</p></details>
+<details><summary>¿Es terapia?</summary><p>No. Es mentoría de carrera con un método estructurado. Si aparece ansiedad o depresión, te recomendaré buscar a un profesional de salud mental.</p></details>
+<details><summary>¿En qué idioma y desde dónde?</summary><p>En español, por videollamada, desde cualquier país. Ajustamos horarios entre zonas.</p></details>
+<details><summary>¿Me garantiza un nuevo trabajo?</summary><p>No. Te da claridad, opciones concretas y un plan para probarlas; los pasos los das tú.</p></details>
+</div>
+</section>
+
+<footer class="band"><div class="wrap"><span>Beyond the Ladder · mentoría para carreras no lineales</span><a href="privacidad.html">Aviso de privacidad</a><a href="#aplica">Aparta tu lugar</a></div></footer>
+
+<script>
+{
+  const WA = ""; // número de WhatsApp Business con lada, solo dígitos, p. ej. 52155...
+  const f = document.getElementById('f'), ok = document.getElementById('ok');
+  const say = t => { ok.className = 'on'; ok.textContent = t; };
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    const n = f.nombre.value.trim();
+    if (!n) { f.nombre.focus(); say('Escribe tu nombre para continuar.'); return; }
+    if (!f.acepto.checked) { f.acepto.focus(); say('Para continuar, acepta el aviso de privacidad.'); return; }
+    const txt = `Hola Oscar, soy ${n}. Quiero un lugar en el piloto de Beyond the Ladder.\nMi momento: ${f.perfil.value}\nLo que me frena: ${f.freno.value.trim() || '—'}\n¿Pagaría después del piloto?: ${f.paga.value}`;
+    if (WA) {
+      const a = document.createElement('a');
+      a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt);
+      a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Abrir WhatsApp con tu mensaje';
+      say('Listo. Si WhatsApp no se abrió solo: ');
+      ok.append(a);
+      a.click();
+    } else {
+      let copied = false;
+      try { await navigator.clipboard.writeText(txt); copied = true; } catch (_) {}
+      say(copied ? 'Copié tu mensaje. Pégalo en un mensaje directo a Oscar por LinkedIn:' : 'Copia este mensaje y envíaselo a Oscar por LinkedIn:');
+      const p = document.createElement('p'); p.id = 'msg'; p.textContent = txt; ok.append(p);
+    }
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
