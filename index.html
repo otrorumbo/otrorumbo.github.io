@@ -13,294 +13,525 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Landing page de un programa de mentoría de carrera para profesionales multidisciplinarios con trayectorias no lineales. Presenta el Método 4D de 4 sesiones, credenciales del mentor, lo que te llevas y un piloto gratuito para los primeros 5 registros, con un formulario que arma un mensaje de WhatsApp y un aviso de privacidad. Diseño en azul cobalto y blanco con acento coral e ilustración de caminos que se abren desde una escalera.">
+<meta name="theme-color" content="#070B1F">
+<meta name="claude:search" content="Landing page de un programa de mentoría de carrera para profesionales multidisciplinarios con trayectorias no lineales. Hero en 3D con WebGL donde una escalera se desarma en tres caminos conforme avanza el scroll. Presenta el Método 4D de 4 sesiones, credenciales del mentor, lo que te llevas y un piloto gratuito para los primeros 5 registros, con un formulario que arma un mensaje de WhatsApp y un aviso de privacidad. Diseño oscuro en azul cobalto con acento coral.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3fc4'/%3E%3Cpath d='M20 56V22M36 56V22' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M20 47h16M20 37h16M20 27h16' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M36 22c0-8 6-12 14-12' fill='none' stroke='%23ff6a3d' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='51' cy='10' r='5' fill='%23ff6a3d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1330);--sky:light-dark(#eef2ff,#151c45);--card:light-dark(#ffffff,#1a2252);--ink:light-dark(#121a3a,#eef1ff);--soft:light-dark(#4a5373,#b9c1e6);--line:light-dark(#dde3f5,#2c3670);--co:#1f3fc4;--co2:#16309c;--cor:#ff6a3d;--teal:#2bb3a6}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{
+  --void:#070B1F; --deep:#0D1333; --panel:#121A3A; --panel2:#161F47;
+  --co:#2B51F0; --co2:#1F3FC4; --co3:#16309C;
+  --cor:#FF6A3D; --teal:#2BB3A6;
+  --sky:#EEF2FF; --soft:#A7B2E0; --line:rgba(167,178,224,.16);
+  --maxw:1180px;
+}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:70px;scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.07;margin:0 0 .5em}
-h1{font-size:clamp(32px,7.4vw,54px)}h2{font-size:clamp(26px,5.4vw,40px)}h3{font-size:19px;line-height:1.25}
-p{margin:0 0 1em;max-width:62ch}
+body{
+  margin:0;background:var(--void);color:var(--sky);
+  font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  overflow-x:clip;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.025em;margin:0 0 .5em}
+h1{font-size:clamp(40px,9.5vw,112px);font-weight:900;letter-spacing:-.04em}
+h2{font-size:clamp(30px,6.2vw,64px);font-weight:900;letter-spacing:-.035em}
+h3{font-size:clamp(18px,2vw,21px);line-height:1.22;letter-spacing:-.015em}
+p{margin:0 0 1em;max-width:64ch}
 a{color:inherit}
-.band{padding:clamp(44px,8vw,92px) max(5vw,18px)}
-.wrap{max-width:1160px;margin:0 auto}
-nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,18px)}
-nav .wrap{display:flex;align-items:center;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;white-space:nowrap}
-.brand svg{width:34px;height:34px;flex:none}
-.brand span{font:800 17px Archivo,sans-serif}.brand em{font-style:normal;font-weight:500}
-nav .lk{display:none;text-decoration:none;font-weight:600;font-size:15px;color:var(--soft)}
-@media(min-width:760px){nav .lk{display:inline}}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:12px;background:var(--cor);color:#fff;font:700 17px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
-.btn:hover{filter:brightness(1.05)}
-nav .btn{min-height:44px;padding:0 18px;font-size:15px}
-.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--cor);outline-offset:3px}
-.hero{background:var(--co);color:#fff;padding-bottom:0}
-.hero .wrap{display:grid;gap:8px}
-.hero p{font-size:clamp(18px,2.4vw,20px);color:#dfe5ff}
-.tag{display:inline-block;background:rgba(255,255,255,.14);border-radius:8px;padding:6px 12px;font-weight:600;font-size:14px;margin-bottom:18px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px}
-.art{margin:28px calc(-1*max(5vw,18px)) 0}
-.art svg{display:block;width:100%;height:auto}
-@media(min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:48px}.hero{padding-bottom:clamp(44px,6vw,80px)}.art{margin:0}.art svg{border-radius:20px}}
-.creds{background:var(--co2);color:#fff;padding:18px max(5vw,18px)}
-.creds .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:center}
-.creds span{font-weight:600;font-size:15px;opacity:.95}
-.creds b{font:800 15px Archivo,sans-serif}
-.sky{background:var(--sky)}
-.feel{display:grid;gap:12px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:700px){.feel{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:1000px){.feel{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.feel div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;font-weight:600;font-size:17px;line-height:1.4}
-.feel div::before{content:"“";display:block;font:800 40px/0.8 Archivo,sans-serif;color:var(--cor);margin-bottom:6px}
-.feel .yes{background:var(--co);color:#fff;border-color:var(--co)}.feel .yes::before{content:"→";color:#fff}
-.get{display:grid;gap:14px;margin-top:24px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:760px){.get{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.get div{border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start}
-.get svg{width:48px;height:48px}
-.get p{margin:0;color:var(--soft);font-size:16px}
-.blue{background:var(--co);color:#fff}.blue p{color:#dfe5ff}
-.road{list-style:none;margin:26px 0 0;padding:0;display:grid}
-.road li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding-bottom:26px;position:relative}
-.road li::before{content:"";position:absolute;left:23px;top:50px;bottom:0;width:6px;border-radius:6px;background:rgba(255,255,255,.25)}
-.road li:last-child::before{display:none}
-.road i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:800 20px Archivo,sans-serif;font-style:normal;background:#fff;color:var(--co)}
-.road li:last-child i{background:var(--cor);color:#fff}
-.road small{font-weight:700;color:#bcc8ff}
-.road p{margin:4px 0 0}
-@media(min-width:900px){.road{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.road li{grid-template-columns:minmax(0,1fr);padding:0}.road li::before{left:52px;right:-20px;top:23px;bottom:auto;width:auto;height:6px}}
-.fit{display:grid;gap:16px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:760px){.fit{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.fit div{background:var(--card);border-radius:16px;padding:22px;border:1px solid var(--line)}
-.fit ul{margin:0;padding-left:20px;display:grid;gap:8px;color:var(--soft)}
-.me{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
-@media(min-width:900px){.me{grid-template-columns:260px minmax(0,1fr)}}
-.photo{width:min(260px,70vw);aspect-ratio:1;border-radius:50%;object-fit:cover;background:var(--co);box-shadow:12px 12px 0 var(--cor);display:block}
-.facts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:18px}
-.facts div{border-left:4px solid var(--cor);padding:4px 0 4px 14px}
-.facts b{display:block;font:800 17px Archivo,sans-serif}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 max(5vw,20px)}
+.band{padding:clamp(72px,12vw,160px) 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:0 0 22px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--cor);flex:none}
+.lead{font-size:clamp(18px,2.3vw,23px);color:var(--soft);max-width:54ch;line-height:1.5}
+
+/* ---------- nav ---------- */
+nav{position:fixed;inset:0 0 auto;z-index:50;padding:14px 0;transition:background .35s,backdrop-filter .35s,padding .35s,border-color .35s;border-bottom:1px solid transparent}
+nav.stuck{background:rgba(7,11,31,.72);backdrop-filter:blur(18px) saturate(1.4);border-bottom-color:var(--line);padding:9px 0}
+nav .wrap{display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto;text-decoration:none;white-space:nowrap}
+.brand svg{width:36px;height:36px;flex:none}
+.brand span{font:900 18px/1 Archivo,sans-serif;letter-spacing:-.02em}
+.brand em{font-style:normal;font-weight:500}
+nav .lk{display:none;text-decoration:none;font-weight:500;font-size:15px;color:var(--soft);transition:color .2s}
+nav .lk:hover{color:var(--sky)}
+@media(min-width:880px){nav .lk{display:inline}}
+
+/* ---------- buttons ---------- */
+.btn{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:54px;padding:0 28px;border-radius:999px;
+  background:var(--cor);color:#1A0A03;font:700 16px Inter,sans-serif;letter-spacing:-.01em;
+  text-decoration:none;border:0;cursor:pointer;white-space:nowrap;overflow:hidden;
+  transition:transform .25s cubic-bezier(.2,.9,.3,1),box-shadow .25s;
+  box-shadow:0 8px 28px -10px rgba(255,106,61,.8);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(255,106,61,.9)}
+.btn:active{transform:translateY(0)}
+.btn.line{background:transparent;color:var(--sky);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.line:hover{box-shadow:inset 0 0 0 1.5px var(--soft);transform:translateY(-2px)}
+nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--cor);outline-offset:3px}
+
+/* ---------- hero + sticky 3d ---------- */
+.stage{position:relative}
+.sticky{position:sticky;top:0;height:100svh;overflow:hidden}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;transition:opacity 1.1s ease}
+.poster.gone{opacity:0}
+.glowtop{position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 80% at 50% 0%,rgba(43,81,240,.34),transparent 62%),
+             radial-gradient(90% 60% at 82% 88%,rgba(255,106,61,.14),transparent 60%)}
+.vig{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,11,31,.78) 0%,rgba(7,11,31,.05) 30%,rgba(7,11,31,.3) 58%,var(--void) 100%)}
+@media(max-width:899px){
+  .vig{background:linear-gradient(180deg,rgba(7,11,31,.8) 0%,rgba(7,11,31,.1) 24%,rgba(7,11,31,.72) 48%,rgba(7,11,31,.94) 72%,var(--void) 100%)}
+}
+
+.hero-copy{position:absolute;inset:auto 0 0;padding-bottom:clamp(40px,8vh,96px);z-index:2}
+.hero-copy .wrap{display:grid;gap:4px}
+h1 .ln{display:block;overflow:hidden}
+h1 .ln > i{display:block;font-style:normal;transform:translateY(102%);transition:transform 1s cubic-bezier(.16,1,.3,1)}
+body.ready h1 .ln > i{transform:translateY(0)}
+body.ready h1 .ln:nth-child(2) > i{transition-delay:.09s}
+body.ready h1 .ln:nth-child(3) > i{transition-delay:.18s}
+h1 .acc{color:var(--cor)}
+.hero-sub{max-width:46ch;color:var(--soft);font-size:clamp(17px,2vw,20px);margin:22px 0 0;opacity:0;transform:translateY(18px);transition:opacity .9s .4s,transform .9s .4s}
+body.ready .hero-sub{opacity:1;transform:none}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;opacity:0;transform:translateY(18px);transition:opacity .9s .55s,transform .9s .55s}
+body.ready .hero-cta{opacity:1;transform:none}
+.pill{display:inline-flex;align-items:center;gap:9px;background:rgba(238,242,255,.07);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font:600 13.5px Inter,sans-serif;color:var(--sky);margin-bottom:26px;backdrop-filter:blur(8px)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--cor);flex:none;box-shadow:0 0 0 0 rgba(255,106,61,.7);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(255,106,61,0)}100%{box-shadow:0 0 0 0 rgba(255,106,61,0)}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}
+  h1 .ln > i,.hero-sub,.hero-cta{transform:none!important;opacity:1!important;transition:none}}
+
+.scrollcue{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;
+  font:600 11px/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);
+  display:grid;justify-items:center;gap:9px;opacity:.75}
+.scrollcue b{display:block;width:1px;height:34px;background:linear-gradient(var(--soft),transparent)}
+
+/* chapters that scrub the 3d */
+.chapters{position:relative;z-index:2;pointer-events:none}
+.chapter{min-height:92svh;display:grid;align-items:center}
+.chapter .box{max-width:460px;background:rgba(13,19,51,.66);backdrop-filter:blur(16px);
+  border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3.4vw,38px);
+  opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s;pointer-events:auto}
+.chapter.in .box{opacity:1;transform:none}
+.chapter:nth-child(even) .box{margin-left:auto}
+.chapter .n{font:900 13px/1 Archivo,sans-serif;letter-spacing:.18em;color:var(--cor);display:block;margin-bottom:14px}
+.chapter h3{font-size:clamp(22px,3vw,30px);margin-bottom:.45em}
+.chapter p{color:var(--soft);margin:0;font-size:16.5px}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}
+ .chapter .box{opacity:1;transform:none}}
+
+/* ---------- marquee creds ---------- */
+.creds{border-block:1px solid var(--line);padding:20px 0;overflow:hidden;background:var(--deep);position:relative;z-index:2}
+.creds .track{display:flex;gap:44px;width:max-content;animation:slide 34s linear infinite}
+.creds:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.creds i{font-style:normal;display:inline-flex;align-items:center;gap:11px;font-size:15px;color:var(--soft);white-space:nowrap}
+.creds b{font:800 15px Archivo,sans-serif;color:var(--sky)}
+.creds i::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--cor);opacity:.6}
+@media (prefers-reduced-motion:reduce){.creds .track{animation:none}}
+
+/* ---------- feel grid ---------- */
+.feel{display:grid;gap:14px;margin-top:44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.feel div{
+  background:linear-gradient(160deg,rgba(238,242,255,.055),rgba(238,242,255,.015));
+  border:1px solid var(--line);border-radius:20px;padding:26px 26px 28px;
+  font-weight:500;font-size:17.5px;line-height:1.42;color:var(--sky);
+  transition:transform .4s cubic-bezier(.2,.9,.3,1),border-color .4s,background .4s}
+.feel div:hover{transform:translateY(-5px);border-color:rgba(255,106,61,.4);background:linear-gradient(160deg,rgba(238,242,255,.09),rgba(238,242,255,.02))}
+.feel div::before{content:"”";display:block;font:900 54px/.55 Archivo,sans-serif;color:var(--cor);margin-bottom:16px;opacity:.9}
+.feel .yes{background:linear-gradient(150deg,var(--co),var(--co3));border-color:transparent;font-weight:700;color:#fff}
+.feel .yes::before{content:"→";font-size:38px;line-height:1;color:#fff}
+.feel .yes:hover{border-color:transparent}
+
+/* ---------- get ---------- */
+.get{display:grid;gap:16px;margin-top:44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.get article{position:relative;border:1px solid var(--line);border-radius:22px;padding:30px 28px 32px;
+  background:rgba(18,26,58,.5);overflow:hidden;transition:border-color .4s,transform .4s cubic-bezier(.2,.9,.3,1)}
+.get article:hover{border-color:rgba(43,81,240,.55);transform:translateY(-5px)}
+.get article::after{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(43,81,240,.3),transparent 70%);opacity:0;transition:opacity .5s}
+.get article:hover::after{opacity:1}
+.get svg{width:46px;height:46px;margin-bottom:18px;position:relative}
+.get h3{position:relative}
+.get p{margin:0;color:var(--soft);font-size:16px;position:relative}
+
+/* ---------- método ---------- */
+.road{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:0;counter-reset:s}
+.road li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);
+  padding:clamp(24px,3vw,34px) 0;border-top:1px solid var(--line);align-items:start;
+  transition:background .4s}
+.road li:last-child{border-bottom:1px solid var(--line)}
+.road li:hover{background:rgba(238,242,255,.03)}
+.road .num{font:900 clamp(40px,7vw,86px)/1 Archivo,sans-serif;letter-spacing:-.05em;
+  color:transparent;-webkit-text-stroke:1.5px var(--soft);opacity:.55;transition:all .4s;min-width:1.2em}
+.road li:hover .num{-webkit-text-stroke-color:var(--cor);opacity:1}
+.road li:last-child .num{-webkit-text-stroke-color:var(--cor);color:transparent;opacity:.9}
+.road small{display:block;font:700 12px/1 Inter,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--cor);margin-bottom:12px}
+.road h3{margin-bottom:.4em;font-size:clamp(19px,2.6vw,27px)}
+.road p{margin:0;color:var(--soft);font-size:16.5px}
+
+/* ---------- quién soy ---------- */
+.me{display:grid;gap:clamp(32px,5vw,64px);grid-template-columns:minmax(0,1fr);align-items:start}
+@media(min-width:960px){.me{grid-template-columns:320px minmax(0,1fr)}}
+.photo-wrap{position:relative;width:min(320px,76vw)}
+.photo{width:100%;aspect-ratio:1/1.08;border-radius:24px;object-fit:cover;object-position:center 18%;display:block;
+  background:var(--co3);position:relative;z-index:1}
+.photo-wrap::before{content:"";position:absolute;inset:16px -16px -16px 16px;border-radius:24px;
+  background:linear-gradient(140deg,var(--cor),rgba(255,106,61,0));z-index:0}
+.facts{display:grid;gap:2px;margin-top:30px;border-top:1px solid var(--line)}
+.facts div{border-bottom:1px solid var(--line);padding:16px 0;display:grid;gap:4px}
+.facts b{font:800 16px Archivo,sans-serif;letter-spacing:-.01em}
 .facts span{color:var(--soft);font-size:15px}
-.seats{display:flex;gap:10px;margin:6px 0 18px}
-.seats span{width:40px;height:40px;border-radius:50%;border:3px solid #fff;background:transparent}
-.seats span:first-child{background:var(--cor);border-color:var(--cor)}
-.apply{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:900px){.apply{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
-form{background:var(--card);color:var(--ink);border-radius:20px;padding:clamp(20px,4vw,32px);display:grid;gap:16px}
-label{font-weight:600;font-size:15px;display:grid;gap:6px}
-input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:50px;width:100%}
-textarea{min-height:96px;resize:vertical}
-fieldset{border:0;padding:0;margin:0}
-legend{font-weight:600;font-size:15px;margin-bottom:8px}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opts label{display:flex;align-items:center;gap:8px;font-weight:500;border:1.5px solid var(--line);border-radius:10px;padding:0 16px;min-height:46px;cursor:pointer}
-.opts input,.ck input{width:20px;height:20px;min-height:0;accent-color:var(--cor);flex:none}
-.ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px}
-#ok{display:none;background:var(--sky);border-radius:10px;padding:14px 16px;font-size:15px}
+
+/* ---------- fit ---------- */
+.fit{display:grid;gap:16px;margin-top:44px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.fit{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fit div{border:1px solid var(--line);border-radius:22px;padding:30px 28px;background:rgba(18,26,58,.42)}
+.fit div.no{background:transparent}
+.fit h3{display:flex;align-items:center;gap:11px;margin-bottom:1em}
+.fit h3::before{content:"";width:26px;height:26px;border-radius:50%;flex:none;
+  background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23070B1F' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E") center/15px no-repeat}
+.fit .no h3::before{background:rgba(238,242,255,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23EEF2FF' stroke-width='3.4' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center/13px no-repeat}
+.fit ul{margin:0;padding:0;list-style:none;display:grid;gap:14px;color:var(--soft);font-size:16.5px}
+.fit li{display:grid;grid-template-columns:auto 1fr;gap:12px}
+.fit li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--soft);opacity:.5;margin-top:11px}
+
+/* ---------- aplica ---------- */
+.apply-band{background:linear-gradient(170deg,var(--deep),var(--void) 70%);position:relative;overflow:hidden}
+.apply-band::before{content:"";position:absolute;inset:-30% -10% auto auto;width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(43,81,240,.22),transparent 68%);pointer-events:none}
+.apply{display:grid;gap:clamp(32px,5vw,56px);grid-template-columns:minmax(0,1fr);position:relative}
+@media(min-width:960px){.apply{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:start}}
+.seats{display:flex;gap:10px;margin:0 0 24px}
+.seats span{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;
+  font:800 14px Archivo,sans-serif;color:var(--soft)}
+.seats span.open{border-color:var(--cor);color:var(--cor)}
+.cal{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:28px}
+.cal small{font-size:14.5px;color:var(--soft)}
+.contact{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:20px;font-size:15.5px;color:var(--soft)}
+.contact a{font-weight:600;color:var(--sky);text-underline-offset:4px}
+form{background:rgba(18,26,58,.72);backdrop-filter:blur(14px);border:1px solid var(--line);
+  border-radius:26px;padding:clamp(24px,3.6vw,38px);display:grid;gap:18px}
+label{font-weight:600;font-size:14.5px;display:grid;gap:8px;color:var(--sky)}
+input,select,textarea{font:16px Inter,sans-serif;padding:14px 16px;border-radius:13px;
+  border:1px solid var(--line);background:rgba(7,11,31,.6);color:var(--sky);min-height:52px;width:100%;
+  transition:border-color .25s,background .25s}
+input::placeholder,textarea::placeholder{color:rgba(167,178,224,.5)}
+input:focus,select:focus,textarea:focus{border-color:var(--co);background:rgba(7,11,31,.85);outline:none}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A7B2E0' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center;background-size:17px;padding-right:46px}
+select option{background:var(--panel);color:var(--sky)}
+textarea{min-height:104px;resize:vertical}
+.ck{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;font-weight:400;font-size:14.5px;color:var(--soft)}
+.ck input{width:21px;height:21px;min-height:0;accent-color:var(--cor);margin-top:1px}
+.ck a{color:var(--sky)}
+#ok{display:none;background:rgba(43,81,240,.14);border:1px solid rgba(43,81,240,.4);border-radius:14px;padding:16px 18px;font-size:15px}
 #ok.on{display:block}
-.cal{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:22px}.cal small{font-size:14px;color:#dfe5ff}
-#ok .btn{margin-top:12px;min-height:46px}
-#msg{white-space:pre-wrap;font-size:14px;color:var(--soft);margin:8px 0 0}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{font-weight:700;font-size:18px;cursor:pointer;min-height:32px}
-details p{margin:10px 0 0;color:var(--soft)}
-.legal h3{margin-top:28px}
-.legal p,.legal li{color:var(--soft);font-size:16px}
-.legal ul{padding-left:20px}
-.blank{border-bottom:2px dashed var(--cor);color:var(--ink);font-weight:600}
-footer{background:var(--co2);color:#dfe5ff;font-size:15px}
-footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
-.wa{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:8;display:flex;align-items:center;gap:8px;min-height:56px;padding:0 18px 0 14px;border-radius:999px;background:#25d366;color:#0b2e17;font:700 15px Inter,sans-serif;text-decoration:none;box-shadow:0 6px 20px rgba(18,26,58,.28)}
-.wa svg{width:28px;height:28px;flex:none}
-.wa:hover{filter:brightness(1.05)}
-.wa{transition:opacity .2s,transform .2s}.wa.off{opacity:0;transform:translateY(12px);pointer-events:none}
-@media(max-width:520px){.wa{padding:0;width:56px;justify-content:center}.wa span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
-.contact{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px;font-size:15px}
-.contact a{font-weight:600}
+#ok .btn{margin-top:14px;min-height:48px}
+#msg{white-space:pre-wrap;font-size:13.5px;color:var(--soft);margin:10px 0 0}
+
+/* ---------- faq ---------- */
+.faq{margin-top:44px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{font:700 clamp(17px,2.1vw,21px) Archivo,sans-serif;letter-spacing:-.015em;cursor:pointer;
+  padding:24px 44px 24px 0;position:relative;list-style:none;transition:color .25s}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--cor)}
+summary::after{content:"";position:absolute;right:4px;top:50%;width:15px;height:15px;margin-top:-7px;
+  background:currentColor;transition:transform .3s;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/contain no-repeat}
+details[open] summary::after{transform:rotate(135deg)}
+details p{margin:0 0 26px;color:var(--soft);max-width:70ch}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);background:var(--deep);padding:clamp(40px,6vw,64px) 0 clamp(28px,4vw,40px)}
+footer .wrap{display:grid;gap:26px}
+.fgrid{display:flex;gap:20px 40px;flex-wrap:wrap;justify-content:space-between;align-items:flex-end}
+.fnav{display:flex;gap:18px 26px;flex-wrap:wrap;font-size:15px;color:var(--soft)}
+.fnav a{text-decoration:none;transition:color .2s}
+.fnav a:hover{color:var(--cor)}
+.fmark{font:900 clamp(38px,11vw,120px)/0.86 Archivo,sans-serif;letter-spacing:-.05em;
+  color:transparent;-webkit-text-stroke:1px rgba(167,178,224,.22);user-select:none}
+.fsmall{font-size:14px;color:var(--soft);opacity:.75}
+
+/* ---------- whatsapp fab ---------- */
+.wa{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));
+  z-index:40;display:flex;align-items:center;gap:9px;min-height:56px;padding:0 20px 0 15px;border-radius:999px;
+  background:#25d366;color:#07240F;font:700 15px Inter,sans-serif;text-decoration:none;
+  box-shadow:0 10px 30px -8px rgba(37,211,102,.6);transition:opacity .3s,transform .3s}
+.wa svg{width:27px;height:27px;flex:none}
+.wa:hover{transform:translateY(-2px)}
+.wa.off{opacity:0;transform:translateY(14px);pointer-events:none}
+@media(max-width:560px){.wa{padding:0;width:56px;justify-content:center}
+ .wa span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+
+/* ---------- cursor ---------- */
+.cur{position:fixed;top:0;left:0;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,106,61,.75);
+  pointer-events:none;z-index:60;transform:translate(-100px,-100px);transition:width .25s,height .25s,background .25s,border-color .25s;
+  mix-blend-mode:difference;will-change:transform}
+.cur.big{width:68px;height:68px;background:rgba(255,106,61,.16)}
+@media(hover:none),(pointer:coarse){.cur{display:none}}
+@media(max-width:899px){.scrollcue{display:none}}
 </style>
 </head>
 <body>
 
-<nav><div class="wrap">
-<a class="brand" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3fc4"/><path d="M20 56V22M36 56V22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M20 47h16M20 37h16M20 27h16" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M36 22c0-8 6-12 14-12" fill="none" stroke="#ff6a3d" stroke-width="5" stroke-linecap="round"/><circle cx="51" cy="10" r="5" fill="#ff6a3d"/></svg><span><em>Otro</em> Rumbo</span></a>
-<a class="lk" href="#metodo">Método</a><a class="lk" href="#quien">Quién soy</a><a class="lk" href="#preguntas">Preguntas</a><a class="btn" href="#aplica">Aplicar</a>
+<div class="cur" aria-hidden="true"></div>
+
+<nav id="nav"><div class="wrap">
+<a class="brand" href="#top" aria-label="Otro Rumbo, inicio"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3fc4"/><path d="M20 56V22M36 56V22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M20 47h16M20 37h16M20 27h16" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M36 22c0-8 6-12 14-12" fill="none" stroke="#ff6a3d" stroke-width="5" stroke-linecap="round"/><circle cx="51" cy="10" r="5" fill="#ff6a3d"/></svg><span><em>Otro</em> Rumbo</span></a>
+<a class="lk" href="#metodo">Método</a><a class="lk" href="#quien">Quién soy</a><a class="lk" href="#para-quien">¿Es para ti?</a><a class="lk" href="#preguntas">Preguntas</a><a class="btn" href="#aplica">Aplicar</a>
 </div></nav>
 
-<header class="hero band">
-<div class="wrap">
-<div>
-<span class="tag">Mentoría para carreras no lineales · Piloto gratis para 5 personas</span>
-<h1>Tu carrera no es una escalera. Es un camino que puedes diseñar.</h1>
-<p>Si tienes muchos intereses y no encajas en un solo camino, en 4 sesiones conviertes tu trayectoria en tres opciones claras de carrera y un plan de 90 días para probar una.</p>
-<div class="cta"><a class="btn" href="#aplica">Aparta tu lugar</a><a class="btn line" href="#metodo">Ver el método</a></div>
-</div>
-<div class="art">
-<svg viewBox="0 0 440 360" role="img" aria-label="Una escalera de la que salen varios caminos en curva hacia distintos destinos, y una persona que camina hacia uno de ellos">
-<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d4fe0"/><stop offset="1" stop-color="#1f3fc4"/></linearGradient></defs>
-<rect width="440" height="360" fill="url(#sk)"/>
-<circle cx="196" cy="50" r="28" fill="#ff6a3d" opacity=".85"/>
-<path d="M0 300c80-26 160 8 240-10s140-30 200-14v84H0z" fill="#16309c"/>
-<g fill="none" stroke-linecap="round">
-<path d="M150 300C150 200 120 150 60 90" stroke="#0e2378" stroke-width="22" transform="translate(3 6)"/>
-<path d="M150 300C150 200 120 150 60 90" stroke="#2bb3a6" stroke-width="18"/>
-<path d="M150 300C160 190 240 180 260 110S330 60 380 70" stroke="#0e2378" stroke-width="22" transform="translate(3 6)"/>
-<path d="M150 300C160 190 240 180 260 110S330 60 380 70" stroke="#ff6a3d" stroke-width="18"/>
-<path d="M150 300C170 230 300 250 330 200S400 160 430 170" stroke="#0e2378" stroke-width="22" transform="translate(3 6)"/>
-<path d="M150 300C170 230 300 250 330 200S400 160 430 170" stroke="#ffffff" stroke-width="18"/>
-</g>
-<g stroke="#c9d3ff" stroke-width="6" stroke-linecap="round" opacity=".9">
-<path d="M126 360V250M174 360V250"/><path d="M126 340h48M126 312h48M126 284h48M126 258h48" stroke-width="5"/>
-</g>
-<circle cx="60" cy="90" r="9" fill="#fff"/><circle cx="380" cy="70" r="9" fill="#fff"/><circle cx="430" cy="170" r="9" fill="#ff6a3d"/>
-<g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#fff">
-<text x="24" y="72">Emprender</text><text x="300" y="44">Nueva industria</text><text x="318" y="150">Rol híbrido</text>
-</g>
-<g transform="translate(232 196)">
-<path d="M6 34l-8 30h7l7-22 6 22h7l-7-30z" fill="#0e2378"/>
-<path d="M0 8c2-8 18-9 21 0l3 28H-2z" fill="#fff"/>
-<circle cx="10" cy="-2" r="8" fill="#8a4b2a"/>
-<path d="M2 -4c0-8 14-9 16 0-5-2-11-2-16 0z" fill="#121a3a"/>
-</g>
-</svg>
-</div>
-</div>
-</header>
+<!-- ============ STAGE: sticky 3D + hero + chapters ============ -->
+<div class="stage" id="top">
+  <div class="sticky">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <svg class="poster" id="poster" viewBox="0 0 440 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Una escalera de la que salen varios caminos en curva hacia distintos destinos">
+      <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16309C"/><stop offset="1" stop-color="#070B1F"/></linearGradient></defs>
+      <rect width="440" height="360" fill="url(#sk)"/>
+      <circle cx="196" cy="50" r="28" fill="#ff6a3d" opacity=".55"/>
+      <g fill="none" stroke-linecap="round">
+        <path d="M150 300C150 200 120 150 60 90" stroke="#2bb3a6" stroke-width="14" opacity=".8"/>
+        <path d="M150 300C160 190 240 180 260 110S330 60 380 70" stroke="#ff6a3d" stroke-width="14" opacity=".8"/>
+        <path d="M150 300C170 230 300 250 330 200S400 160 430 170" stroke="#EEF2FF" stroke-width="14" opacity=".7"/>
+      </g>
+      <g stroke="#c9d3ff" stroke-width="6" stroke-linecap="round" opacity=".55">
+        <path d="M126 360V250M174 360V250"/><path d="M126 340h48M126 312h48M126 284h48M126 258h48" stroke-width="5"/>
+      </g>
+      <circle cx="60" cy="90" r="8" fill="#fff"/><circle cx="380" cy="70" r="8" fill="#fff"/><circle cx="430" cy="170" r="8" fill="#ff6a3d"/>
+    </svg>
+    <div class="glowtop"></div>
+    <div class="vig"></div>
 
-<div class="creds"><div class="wrap">
-<span><b>MSc</b> Technology Innovation &amp; Entrepreneurship, KAUST</span>
-<span><b>Ex</b> Diseño Organizacional, Nestlé México</span>
-<span><b>Co-founder</b> Celal-Mex</span>
-<span><b>Ex</b> Coordinador, Enactus México</span>
+    <div class="hero-copy">
+      <div class="wrap">
+        <span class="pill"><span class="dot"></span>Piloto gratis · solo 5 lugares</span>
+        <h1>
+          <span class="ln"><i>Tu carrera</i></span>
+          <span class="ln"><i>no es una</i></span>
+          <span class="ln"><i class="acc">escalera.</i></span>
+        </h1>
+        <p class="hero-sub">Es un camino que puedes diseñar. En 4 sesiones conviertes tu trayectoria dispersa en tres opciones claras y un plan de 90 días para probar una.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#aplica">Aparta tu lugar</a>
+          <a class="btn line" href="#metodo">Ver el método</a>
+        </div>
+      </div>
+    </div>
+    <div class="scrollcue" aria-hidden="true"><span>Desliza</span><b></b></div>
+  </div>
+
+  <!-- chapters scrub the scene behind them -->
+  <div class="chapters">
+    <section class="chapter"><div class="wrap"><div class="box">
+      <span class="n">01 — EL PROBLEMA</span>
+      <h3>Te dijeron que eligieras una sola cosa</h3>
+      <p>Una carrera, una industria, un título. Subir peldaño por peldaño y no mirar a los lados. Así se construye un CV que se lee rápido y una vida que no se parece a ti.</p>
+    </div></div></section>
+    <section class="chapter"><div class="wrap"><div class="box">
+      <span class="n">02 — LO QUE PASA</span>
+      <h3>Pero tu valor está en la combinación</h3>
+      <p>Ciencia y negocio. Corporativo y emprendimiento. Técnico y humano. Lo que parecía falta de rumbo es, bien leído, una ventaja que casi nadie más tiene.</p>
+    </div></div></section>
+    <section class="chapter"><div class="wrap"><div class="box">
+      <span class="n">03 — LA SALIDA</span>
+      <h3>No hay un camino. Hay varios, y se diseñan</h3>
+      <p>El Método 4D toma tu historia completa y la convierte en tres futuros concretos, con lo que falta para cada uno y un plan para probar el primero en 90 días.</p>
+    </div></div></section>
+  </div>
+</div>
+
+<!-- ============ creds marquee ============ -->
+<div class="creds"><div class="track" aria-hidden="false">
+  <i><b>MSc</b> Technology Innovation &amp; Entrepreneurship, KAUST</i>
+  <i><b>Ex</b> Diseño Organizacional, Nestlé México</i>
+  <i><b>Co-founder</b> Celal-Mex</i>
+  <i><b>Ex</b> Coordinador, Enactus México</i>
+  <i><b>I+D</b> Tec de Monterrey</i>
+  <i aria-hidden="true"><b>MSc</b> Technology Innovation &amp; Entrepreneurship, KAUST</i>
+  <i aria-hidden="true"><b>Ex</b> Diseño Organizacional, Nestlé México</i>
+  <i aria-hidden="true"><b>Co-founder</b> Celal-Mex</i>
+  <i aria-hidden="true"><b>Ex</b> Coordinador, Enactus México</i>
+  <i aria-hidden="true"><b>I+D</b> Tec de Monterrey</i>
 </div></div>
 
+<!-- ============ ¿te suena? ============ -->
 <section class="band" id="problema">
 <div class="wrap">
-<h2>¿Te suena alguna?</h2>
-<p>Te dijeron que eligieras una sola cosa. Pero tu valor está en la combinación.</p>
-<div class="feel">
-<div>Tengo demasiados intereses y no sé cuál priorizar.</div>
-<div>Estudié una cosa y quiero trabajar en otra.</div>
-<div>Mi CV no refleja todo lo que puedo aportar.</div>
-<div>Quiero reinventarme sin tirar lo que ya construí.</div>
-<div>No conozco a nadie con la carrera que yo quiero.</div>
-<div class="yes">Si dijiste que sí a una, este programa es para ti.</div>
-</div>
+  <p class="eyebrow rv">¿Te suena alguna?</p>
+  <h2 class="rv">Cinco frases que<br>escucho todo el tiempo</h2>
+  <div class="feel">
+    <div class="rv">Tengo demasiados intereses y no sé cuál priorizar.</div>
+    <div class="rv">Estudié una cosa y quiero trabajar en otra.</div>
+    <div class="rv">Mi CV no refleja todo lo que puedo aportar.</div>
+    <div class="rv">Quiero reinventarme sin tirar lo que ya construí.</div>
+    <div class="rv">No conozco a nadie con la carrera que yo quiero.</div>
+    <div class="rv yes">Si dijiste que sí a una, este programa es para ti.</div>
+  </div>
 </div>
 </section>
 
-<section class="band sky" id="resultado">
+<!-- ============ lo que te llevas ============ -->
+<section class="band" id="resultado">
 <div class="wrap">
-<h2>Lo que te llevas</h2>
-<p>No son horas de plática: sales con decisiones y un documento que puedes volver a abrir cada vez que dudes.</p>
-<div class="get">
-<div><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#1f3fc4"/><path d="M14 25l7 7 13-15" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><h3>Claridad sobre quién eres</h3><p>Tus fortalezas, lo que te da energía y los patrones que se repiten en tu historia.</p></span></div>
-<div><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#1f3fc4"/><path d="M14 36V24c0-6 4-10 10-10M24 14c6 0 10 4 10 10" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><circle cx="34" cy="30" r="4" fill="#ff6a3d"/></svg><span><h3>Tres escenarios de carrera</h3><p>Futuros posibles que combinan tus intereses, con lo que te falta para llegar a cada uno.</p></span></div>
-<div><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#1f3fc4"/><path d="M14 16h20M14 24h20M14 32h11" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg><span><h3>Un plan de 90 días</h3><p>Experimentos baratos para probar un escenario antes de renunciar o invertir en otra maestría.</p></span></div>
-<div><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#ff6a3d"/><rect x="15" y="11" width="18" height="26" rx="3" fill="#fff"/><path d="M19 18h10M19 24h10M19 30h6" stroke="#ff6a3d" stroke-width="3" stroke-linecap="round"/></svg><span><h3>Tu Mapa de Ruta</h3><p>Mapa de identidad, portafolio de capacidades, mapa de oportunidades, escenarios y plan.</p></span></div>
-</div>
+  <p class="eyebrow rv">Lo que te llevas</p>
+  <h2 class="rv">Decisiones, no<br>horas de plática</h2>
+  <p class="lead rv">Sales con un documento que puedes volver a abrir cada vez que dudes.</p>
+  <div class="get">
+    <article class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#1f3fc4"/><path d="M14 25l7 7 13-15" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Claridad sobre quién eres</h3><p>Tus fortalezas, lo que te da energía y los patrones que se repiten en tu historia.</p></article>
+    <article class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#1f3fc4"/><path d="M14 36V24c0-6 4-10 10-10M24 14c6 0 10 4 10 10" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><circle cx="34" cy="30" r="4" fill="#ff6a3d"/></svg>
+      <h3>Tres escenarios de carrera</h3><p>Futuros posibles que combinan tus intereses, con lo que te falta para llegar a cada uno.</p></article>
+    <article class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#1f3fc4"/><path d="M14 16h20M14 24h20M14 32h11" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg>
+      <h3>Un plan de 90 días</h3><p>Experimentos baratos para probar un escenario antes de renunciar o invertir en otra maestría.</p></article>
+    <article class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#ff6a3d"/><rect x="15" y="11" width="18" height="26" rx="3" fill="#fff"/><path d="M19 18h10M19 24h10M19 30h6" stroke="#ff6a3d" stroke-width="3" stroke-linecap="round"/></svg>
+      <h3>Tu Mapa de Ruta</h3><p>Mapa de identidad, portafolio de capacidades, mapa de oportunidades, escenarios y plan.</p></article>
+  </div>
 </div>
 </section>
 
-<section class="band blue" id="metodo">
+<!-- ============ método ============ -->
+<section class="band" id="metodo">
 <div class="wrap">
-<h2>El Método 4D</h2>
-<p>4 sesiones de 60 a 75 minutos por videollamada, una por semana.</p>
-<ol class="road">
-<li><i>1</i><div><small>Descubre</small><h3>¿Quién eres más allá de tu puesto?</h3><p>Tu historia, tus motivaciones y tus fortalezas.</p></div></li>
-<li><i>2</i><div><small>Descifra</small><h3>¿Qué sabes hacer y cómo se combina?</h3><p>Habilidades transferibles y combinaciones únicas.</p></div></li>
-<li><i>3</i><div><small>Explora</small><h3>¿Qué futuros podrías construir?</h3><p>Tres escenarios y lo que falta para cada uno.</p></div></li>
-<li><i>4</i><div><small>Diseña</small><h3>¿Cómo empiezas?</h3><p>Tu Mapa de Ruta y tus primeros experimentos.</p></div></li>
-</ol>
+  <p class="eyebrow rv">El Método 4D</p>
+  <h2 class="rv">Cuatro sesiones.<br>Cuatro preguntas.</h2>
+  <p class="lead rv">De 60 a 75 minutos por videollamada, una por semana.</p>
+  <ol class="road">
+    <li class="rv"><span class="num">1</span><div><small>Descubre</small><h3>¿Quién eres más allá de tu puesto?</h3><p>Tu historia, tus motivaciones y tus fortalezas.</p></div></li>
+    <li class="rv"><span class="num">2</span><div><small>Descifra</small><h3>¿Qué sabes hacer y cómo se combina?</h3><p>Habilidades transferibles y combinaciones únicas.</p></div></li>
+    <li class="rv"><span class="num">3</span><div><small>Explora</small><h3>¿Qué futuros podrías construir?</h3><p>Tres escenarios y lo que falta para cada uno.</p></div></li>
+    <li class="rv"><span class="num">4</span><div><small>Diseña</small><h3>¿Cómo empiezas?</h3><p>Tu Mapa de Ruta y tus primeros experimentos.</p></div></li>
+  </ol>
 </div>
 </section>
 
+<!-- ============ quién soy ============ -->
 <section class="band" id="quien">
-<div class="wrap me">
-<img class="photo" src="oscar.jpg" width="499" height="505" alt="Oscar Martínez, sonriendo, con traje oscuro y corbata gris">
-<div>
-<h2>Hola, soy Oscar</h2>
-<p>Mi carrera tampoco fue una escalera. Estudié ingeniería biotecnológica e hice I+D en el Tec de Monterrey. Cofundé Celal-Mex, una startup de materiales a partir de residuos agrícolas, donde formé a más de 20 practicantes. Coordiné universidades en Enactus México y di talleres de autoempleo en comunidades de Guanajuato.</p>
-<p>Después entré a Recursos Humanos en Nestlé México, en Diseño Organizacional: rediseñé con los líderes del negocio el área de Ventas (más de 3,000 personas) y parte de Supply Chain. Ahí vi desde dentro cómo las empresas definen puestos, perfiles y trayectorias. Hoy hago la maestría en Technology Innovation and Entrepreneurship en KAUST, en Arabia Saudita.</p>
-<p>Durante años eso parecía falta de rumbo. Hoy es mi ventaja, y el método que uso para decidir es el que te enseño.</p>
-<div class="facts">
-<div><b>Ciencia</b><span>Ingeniería biotecnológica, I+D en el Tec, iGEM</span></div>
-<div><b>Corporativo</b><span>Diseño organizacional en Nestlé México</span></div>
-<div><b>Emprendimiento e impacto</b><span>Celal-Mex, Enactus México</span></div>
-<div><b>Academia internacional</b><span>MSc en KAUST</span></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="band sky" id="para-quien">
 <div class="wrap">
-<h2>¿Es para ti?</h2>
-<div class="fit">
-<div><h3>Sí, si…</h3><ul><li>Tienes entre 23 y 35 años y experiencia en más de un área.</li><li>Quieres un siguiente paso que junte tus intereses en vez de elegir uno.</li><li>Estás dispuesto a probar cosas pequeñas antes de decidir.</li></ul></div>
-<div><h3>No, si…</h3><ul><li>Buscas que alguien te consiga trabajo o revise solo tu CV.</li><li>Necesitas apoyo de salud mental: ahí lo indicado es un profesional.</li><li>Quieres una respuesta en una sola sesión.</li></ul></div>
-</div>
-</div>
-</section>
-
-<section class="band blue" id="aplica">
-<div class="wrap apply">
-<div>
-<h2>Solo 5 lugares, por orden de registro</h2>
-<div class="seats" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-<p>El piloto es gratis para las primeras 5 personas que se registren. A cambio te pido feedback honesto y medir tu claridad antes y después.</p>
-<p>Son dos pasos: llena el formulario y agenda una llamada de 30 minutos en mi calendario para ver si el programa encaja contigo. Te confirmo tu lugar después de la llamada. Si ya se llenó, quedas en lista de espera para la siguiente generación.</p>
-<p class="cal"><a class="btn line" id="agenda" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3qNK9dWXYYJ-rYXij6WQADw7EE7ucjexchFHDDFL1GJK693zkqMs2tqHxYD9QIvL3uLCg5lwHQ" target="_blank" rel="noopener">Agenda tu llamada de 30 min</a><small>Por Google Meet · eliges el horario que te acomode</small></p>
-<p class="contact">¿Dudas antes de aplicar? <a href="https://wa.me/522215656238?text=Hola%20Oscar%2C%20vi%20la%20p%C3%A1gina%20de%20Otro%20Rumbo%20y%20tengo%20una%20pregunta%20sobre%20el%20piloto." target="_blank" rel="noopener">Escríbeme por WhatsApp</a></p>
-</div>
-<form id="f" novalidate>
-<label for="nombre">Tu nombre<input id="nombre" name="nombre" autocomplete="name" required></label>
-<label for="correo">Correo<input id="correo" name="correo" type="email" autocomplete="email" inputmode="email" placeholder="tu@correo.com"></label>
-<label for="pais">País y ciudad<input id="pais" name="pais" autocomplete="country-name" placeholder="p. ej. México, CDMX"></label>
-<label for="perfil">¿Qué describe mejor tu momento?
-<select id="perfil" name="perfil">
-<option>Tengo varios intereses y no sé cuál priorizar</option>
-<option>Quiero cambiar de área o industria</option>
-<option>Estoy por terminar estudios y no sé qué sigue</option>
-<option>Quiero emprender sin perder mi carrera</option>
-<option>Otro</option>
-</select></label>
-<label for="freno">¿Qué decisión de carrera quieres resolver?<textarea id="freno" name="freno" placeholder="En una o dos frases"></textarea></label>
-<label for="origen">¿Cómo te enteraste de Otro Rumbo?
-<select id="origen" name="origen">
-<option>LinkedIn</option>
-<option>Me lo recomendaron</option>
-<option>Instagram u otra red</option>
-<option>Otro</option>
-</select></label>
-<label class="ck" for="acepto"><input type="checkbox" id="acepto" name="acepto"><span>Leí y acepto el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad y los términos</a>.</span></label>
-<button class="btn" type="submit" id="send">Quiero mi lugar</button>
-<div id="ok" role="status"></div>
-</form>
+  <p class="eyebrow rv">Quién soy</p>
+  <h2 class="rv">Hola, soy Oscar</h2>
+  <div class="me">
+    <div class="photo-wrap rv"><img class="photo" src="oscar.jpg" width="499" height="505" alt="Oscar Martínez, sonriendo, con traje oscuro y corbata gris" loading="lazy"></div>
+    <div class="rv">
+      <p>Mi carrera tampoco fue una escalera. Estudié ingeniería biotecnológica e hice I+D en el Tec de Monterrey. Durante casi cuatro años cofundé y dirigí I+D en Celal-Mex, una startup mexicana que convierte residuos agrícolas en materia prima sostenible: ahí diseñé el producto y el proceso, levanté más de 200 mil pesos, registré la marca ante el IMPI, formé a más de veinte practicantes y hablé del proyecto en el Tec de Monterrey, UNITEC, NTT Data y la Enactus World Cup. En paralelo coordiné universidades en Enactus México y di talleres de autoempleo en comunidades de Guanajuato.</p>
+      <p>Después entré a Recursos Humanos en Nestlé México, en Diseño Organizacional: rediseñé con los líderes del negocio el área de Ventas (más de 3,000 personas) y parte de Supply Chain. Ahí vi desde dentro cómo las empresas definen puestos, perfiles y trayectorias. Hoy hago la maestría en Technology Innovation and Entrepreneurship en KAUST, en Arabia Saudita.</p>
+      <p>Durante años eso parecía falta de rumbo. Hoy es mi ventaja, y el método que uso para decidir es el que te enseño.</p>
+      <div class="facts">
+        <div><b>Ciencia</b><span>Ingeniería biotecnológica, I+D en el Tec, iGEM</span></div>
+        <div><b>Corporativo</b><span>Diseño organizacional en Nestlé México</span></div>
+        <div><b>Emprendimiento e impacto</b><span>Celal-Mex, Enactus México</span></div>
+        <div><b>Academia internacional</b><span>MSc en KAUST</span></div>
+      </div>
+    </div>
+  </div>
 </div>
 </section>
 
+<!-- ============ ¿es para ti? ============ -->
+<section class="band" id="para-quien">
+<div class="wrap">
+  <p class="eyebrow rv">¿Es para ti?</p>
+  <h2 class="rv">Prefiero decirte<br>que no a tiempo</h2>
+  <div class="fit">
+    <div class="rv"><h3>Sí, si…</h3><ul>
+      <li>Tienes entre 23 y 35 años y experiencia en más de un área.</li>
+      <li>Quieres un siguiente paso que junte tus intereses en vez de elegir uno.</li>
+      <li>Estás dispuesto a probar cosas pequeñas antes de decidir.</li>
+    </ul></div>
+    <div class="rv no"><h3>No, si…</h3><ul>
+      <li>Buscas que alguien te consiga trabajo o revise solo tu CV.</li>
+      <li>Necesitas apoyo de salud mental: ahí lo indicado es un profesional.</li>
+      <li>Quieres una respuesta en una sola sesión.</li>
+    </ul></div>
+  </div>
+</div>
+</section>
+
+<!-- ============ aplica ============ -->
+<section class="band apply-band" id="aplica">
+<div class="wrap">
+  <div class="apply">
+    <div class="rv">
+      <p class="eyebrow">Aparta tu lugar</p>
+      <h2>Solo 5 lugares,<br>por orden de registro</h2>
+      <div class="seats" aria-label="5 lugares disponibles"><span class="open">1</span><span class="open">2</span><span class="open">3</span><span class="open">4</span><span class="open">5</span></div>
+      <p>El piloto es gratis para las primeras 5 personas que se registren. A cambio te pido feedback honesto y medir tu claridad antes y después.</p>
+      <p>Son dos pasos: llena el formulario y agenda una llamada de 30 minutos en mi calendario para ver si el programa encaja contigo. Te confirmo tu lugar después de la llamada. Si ya se llenó, quedas en lista de espera para la siguiente generación.</p>
+      <p class="cal"><a class="btn line" id="agenda" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3qNK9dWXYYJ-rYXij6WQADw7EE7ucjexchFHDDFL1GJK693zkqMs2tqHxYD9QIvL3uLCg5lwHQ" target="_blank" rel="noopener">Agenda tu llamada de 30 min</a><small>Por Google Meet · eliges el horario que te acomode</small></p>
+      <p class="contact">¿Dudas antes de aplicar? <a href="https://wa.me/522215656238?text=Hola%20Oscar%2C%20vi%20la%20p%C3%A1gina%20de%20Otro%20Rumbo%20y%20tengo%20una%20pregunta%20sobre%20el%20piloto." target="_blank" rel="noopener">Escríbeme por WhatsApp</a></p>
+    </div>
+    <form id="f" novalidate class="rv">
+      <label for="nombre">Tu nombre<input id="nombre" name="nombre" autocomplete="name" required placeholder="Nombre y apellido"></label>
+      <label for="correo">Correo<input id="correo" name="correo" type="email" autocomplete="email" inputmode="email" placeholder="tu@correo.com"></label>
+      <label for="pais">País y ciudad<input id="pais" name="pais" autocomplete="country-name" placeholder="p. ej. México, CDMX"></label>
+      <label for="perfil">¿Qué describe mejor tu momento?
+      <select id="perfil" name="perfil">
+        <option>Tengo varios intereses y no sé cuál priorizar</option>
+        <option>Quiero cambiar de área o industria</option>
+        <option>Estoy por terminar estudios y no sé qué sigue</option>
+        <option>Quiero emprender sin perder mi carrera</option>
+        <option>Otro</option>
+      </select></label>
+      <label for="freno">¿Qué decisión de carrera quieres resolver?<textarea id="freno" name="freno" placeholder="En una o dos frases"></textarea></label>
+      <label for="origen">¿Cómo te enteraste de Otro Rumbo?
+      <select id="origen" name="origen">
+        <option>LinkedIn</option>
+        <option>Me lo recomendaron</option>
+        <option>Instagram u otra red</option>
+        <option>Otro</option>
+      </select></label>
+      <label class="ck" for="acepto"><input type="checkbox" id="acepto" name="acepto"><span>Leí y acepto el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad y los términos</a>.</span></label>
+      <button class="btn" type="submit" id="send">Quiero mi lugar</button>
+      <div id="ok" role="status"></div>
+    </form>
+  </div>
+</div>
+</section>
+
+<!-- ============ faq ============ -->
 <section class="band" id="preguntas">
 <div class="wrap">
-<h2>Preguntas frecuentes</h2>
-<details><summary>¿De verdad es gratis?</summary><p>Sí, para los primeros 5 registros. Después el programa tendrá precio, y las personas del piloto me ayudarán a definirlo.</p></details>
-<details><summary>¿Cuánto tiempo necesito?</summary><p>Unas 5 horas en total: 4 sesiones de 60 a 75 minutos, una por semana, más pequeños ejercicios entre sesiones.</p></details>
-<details><summary>¿Es terapia?</summary><p>No. Es mentoría de carrera con un método estructurado. Si aparece ansiedad o depresión, te recomendaré buscar a un profesional de salud mental.</p></details>
-<details><summary>¿En qué idioma y desde dónde?</summary><p>En español, por videollamada, desde cualquier país. Ajustamos horarios entre zonas.</p></details>
-<details><summary>¿Me garantiza un nuevo trabajo?</summary><p>No. Te da claridad, opciones concretas y un plan para probarlas; los pasos los das tú.</p></details>
-<details><summary>¿Puedo hablar contigo antes de decidir?</summary><p>Claro. Escríbeme por <a href="https://wa.me/522215656238?text=Hola%20Oscar%2C%20vi%20la%20p%C3%A1gina%20de%20Otro%20Rumbo%20y%20tengo%20una%20pregunta." target="_blank" rel="noopener">WhatsApp al +52 221 565 6238</a> o <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3qNK9dWXYYJ-rYXij6WQADw7EE7ucjexchFHDDFL1GJK693zkqMs2tqHxYD9QIvL3uLCg5lwHQ" target="_blank" rel="noopener">agenda 30 minutos</a> sin compromiso. Respondo en menos de 24 horas.</p></details>
+  <p class="eyebrow rv">Preguntas frecuentes</p>
+  <h2 class="rv">Lo que suelen<br>preguntarme</h2>
+  <div class="faq rv">
+    <details><summary>¿De verdad es gratis?</summary><p>Sí, para los primeros 5 registros. Después el programa tendrá precio, y las personas del piloto me ayudarán a definirlo.</p></details>
+    <details><summary>¿Cuánto tiempo necesito?</summary><p>Unas 5 horas en total: 4 sesiones de 60 a 75 minutos, una por semana, más pequeños ejercicios entre sesiones.</p></details>
+    <details><summary>¿Es terapia?</summary><p>No. Es mentoría de carrera con un método estructurado. Si aparece ansiedad o depresión, te recomendaré buscar a un profesional de salud mental.</p></details>
+    <details><summary>¿En qué idioma y desde dónde?</summary><p>En español, por videollamada, desde cualquier país. Ajustamos horarios entre zonas.</p></details>
+    <details><summary>¿Me garantiza un nuevo trabajo?</summary><p>No. Te da claridad, opciones concretas y un plan para probarlas; los pasos los das tú.</p></details>
+    <details><summary>¿Puedo hablar contigo antes de decidir?</summary><p>Claro. Escríbeme por <a href="https://wa.me/522215656238?text=Hola%20Oscar%2C%20vi%20la%20p%C3%A1gina%20de%20Otro%20Rumbo%20y%20tengo%20una%20pregunta." target="_blank" rel="noopener">WhatsApp al +52 221 565 6238</a> o <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3qNK9dWXYYJ-rYXij6WQADw7EE7ucjexchFHDDFL1GJK693zkqMs2tqHxYD9QIvL3uLCg5lwHQ" target="_blank" rel="noopener">agenda 30 minutos</a> sin compromiso. Respondo en menos de 24 horas.</p></details>
+  </div>
 </div>
 </section>
 
-<footer class="band"><div class="wrap"><span>Otro Rumbo · mentoría para carreras no lineales</span><a href="https://wa.me/522215656238" target="_blank" rel="noopener">WhatsApp +52 221 565 6238</a><a href="privacidad.html">Aviso de privacidad</a><a href="#aplica">Aparta tu lugar</a></div></footer>
+<footer>
+<div class="wrap">
+  <div class="fmark" aria-hidden="true">OTRO RUMBO</div>
+  <div class="fgrid">
+    <div class="fsmall">Mentoría para carreras no lineales<br>Oscar Martínez González</div>
+    <div class="fnav">
+      <a href="https://wa.me/522215656238" target="_blank" rel="noopener">WhatsApp +52 221 565 6238</a>
+      <a href="privacidad.html">Aviso de privacidad</a>
+      <a href="#aplica">Aparta tu lugar</a>
+    </div>
+  </div>
+</div>
+</footer>
 
-<a class="wa" href="https://wa.me/522215656238?text=Hola%20Oscar%2C%20vi%20la%20p%C3%A1gina%20de%20Otro%20Rumbo%20y%20quiero%20saber%20m%C3%A1s%20del%20piloto." target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5A12.5 12.5 0 0 0 5.2 22.3L3.6 28.4l6.3-1.6A12.5 12.5 0 1 0 16 3.5z" fill="#fff"/><path d="M16 5.6a10.4 10.4 0 0 0-8.9 15.8l.3.4-1 3.6 3.7-1 .4.2A10.4 10.4 0 1 0 16 5.6z" fill="#25d366"/><path d="M12.2 10.2c-.3-.6-.6-.6-.9-.6h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.6 4.1 6.4 5.6 3.1 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.5-1.2c-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.8-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7l-1.1-2.7z" fill="#fff"/></svg><span>WhatsApp</span></a>
+<a class="wa" href="https://wa.me/522215656238?text=Hola%20Oscar%2C%20vi%20la%20p%C3%A1gina%20de%20Otro%20Rumbo%20y%20quiero%20saber%20m%C3%A1s%20del%20piloto." target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5A12.5 12.5 0 0 0 5.2 22.3L3.6 28.4l6.3-1.6A12.5 12.5 0 1 0 16 3.5z" fill="#07240F" opacity=".15"/><path d="M16 5.6a10.4 10.4 0 0 0-8.9 15.8l.3.4-1 3.6 3.7-1 .4.2A10.4 10.4 0 1 0 16 5.6z" fill="#07240F" opacity=".2"/><path d="M12.2 10.2c-.3-.6-.6-.6-.9-.6h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.6 4.1 6.4 5.6 3.1 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.5-1.2c-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.8-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7l-1.1-2.7z" fill="#07240F"/></svg><span>WhatsApp</span></a>
 
+<!-- ============ form + ui ============ -->
 <script>
 {
   const WA = "522215656238"; // WhatsApp Business (+52 221 565 6238)
@@ -333,8 +564,209 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
     c.removeAttribute('id'); c.className = 'btn'; c.textContent = 'Paso 2: agenda tu llamada';
     ok.append(c);
   });
+
+  // nav background + hero hands over to the chapters
+  const nav = document.getElementById('nav');
+  const heroCopy = document.querySelector('.hero-copy');
+  const cue = document.querySelector('.scrollcue');
+  let ticking = false;
+  const paint = () => {
+    ticking = false;
+    nav.classList.toggle('stuck', scrollY > 40);
+    const k = Math.min(1, scrollY / (innerHeight * .62));
+    const o = 1 - k;
+    heroCopy.style.opacity = o;
+    heroCopy.style.transform = `translateY(${-k * 48}px)`;
+    heroCopy.style.pointerEvents = k > .85 ? 'none' : '';
+    cue.style.opacity = Math.max(0, .75 - k * 2);
+  };
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(paint); } };
+  addEventListener('scroll', onScroll, { passive: true }); paint();
+
+  // reveal on scroll
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px', threshold: .12 });
+    document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+    const co = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('in', e.isIntersecting)), { threshold: .35 });
+    document.querySelectorAll('.chapter').forEach(el => co.observe(el));
+  } else {
+    document.querySelectorAll('.rv,.chapter').forEach(el => el.classList.add('in'));
+  }
+
+  // kinetic cursor (fine pointers only)
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    const cur = document.querySelector('.cur');
+    let x = innerWidth / 2, y = innerHeight / 2, tx = x, ty = y;
+    addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; }, { passive: true });
+    (function loop() { x += (tx - x) * .18; y += (ty - y) * .18; cur.style.transform = `translate(${x - 17}px,${y - 17}px)`; requestAnimationFrame(loop); })();
+    document.querySelectorAll('a,button,summary,input,select,textarea').forEach(el => {
+      el.addEventListener('pointerenter', () => cur.classList.add('big'));
+      el.addEventListener('pointerleave', () => cur.classList.remove('big'));
+    });
+  }
+
+  requestAnimationFrame(() => document.body.classList.add('ready'));
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
+<!-- ============ 3D stage ============ -->
+<script type="module">
+const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cv = document.getElementById('scene');
+const poster = document.getElementById('poster');
+let gl = null;
+try { gl = cv.getContext('webgl2') || cv.getContext('webgl'); } catch (_) {}
+if (gl && !reduce) {
+  try {
+    const THREE = await import('https://esm.sh/three@0.169.0');
+    const stage = document.querySelector('.stage');
+
+    const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.setSize(innerWidth, innerHeight, false);
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x070b1f, 0.0145);
+
+    const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.1, 180);
+    camera.position.set(0, 7, 26);
+
+    scene.add(new THREE.HemisphereLight(0x9db2ff, 0x0a1030, 2.1));
+    const key = new THREE.DirectionalLight(0xffffff, 2.9); key.position.set(9, 16, 12); scene.add(key);
+    const rim = new THREE.DirectionalLight(0xff6a3d, 1.8); rim.position.set(-10, 3, -8); scene.add(rim);
+    const fill = new THREE.DirectionalLight(0x2b51f0, 1.2); fill.position.set(-6, 2, 14); scene.add(fill);
+
+    // three diverging routes
+    const curves = [
+      new THREE.CatmullRomCurve3([new THREE.Vector3(-1.1,-1.2,11), new THREE.Vector3(-4.5,2.2,3), new THREE.Vector3(-10.5,5.4,-6), new THREE.Vector3(-16,7.6,-16)]),
+      new THREE.CatmullRomCurve3([new THREE.Vector3(0,-1.6,11.6), new THREE.Vector3(.4,3.4,2), new THREE.Vector3(1.4,7.4,-8), new THREE.Vector3(2.6,10.8,-19)]),
+      new THREE.CatmullRomCurve3([new THREE.Vector3(1.1,-1.2,11), new THREE.Vector3(5.6,2,3), new THREE.Vector3(12,4.4,-5), new THREE.Vector3(18.5,6.4,-14)])
+    ];
+    const tints = [0x2bb3a6, 0xff6a3d, 0xeef2ff];
+
+    const STEPS = 12;                        // rungs per route
+    const TOTAL = STEPS * 3;                 // interleaved into one ladder
+    const RUNG = 0.56, DEPTH = 0.68;
+    const geo = new THREE.BoxGeometry(3.2, .3, 1.15);
+    const group = new THREE.Group(); scene.add(group);
+    const slabs = [];
+    const pale = new THREE.Color(0xc9d3ff);
+    const qFlat = new THREE.Quaternion();    // identity: a level rung
+    const m4 = new THREE.Matrix4(), up = new THREE.Vector3(0, 1, 0);
+
+    curves.forEach((curve, r) => {
+      for (let i = 0; i < STEPS; i++) {
+        const t = i / (STEPS - 1);
+        const mat = new THREE.MeshStandardMaterial({ color: pale.clone(), roughness: .36, metalness: .16 });
+        const m = new THREE.Mesh(geo, mat);
+        const gi = i * 3 + r;                                  // global rung index → one clean ladder
+        const closed = new THREE.Vector3(0, gi * RUNG - TOTAL * RUNG / 2, 9 - gi * DEPTH);
+        const open = curve.getPointAt(t);
+        m4.lookAt(new THREE.Vector3(), curve.getTangentAt(t), up);
+        const qOpen = new THREE.Quaternion().setFromRotationMatrix(m4);
+        m.userData = { open, closed, qOpen, t, r, tint: new THREE.Color(tints[r]), wob: Math.random() * 6.28 };
+        m.position.copy(closed);
+        group.add(m); slabs.push(m);
+      }
+    });
+
+    // ladder rails, visible only while stacked
+    const railMat = new THREE.MeshStandardMaterial({ color: 0xc9d3ff, roughness: .5, metalness: .1, transparent: true, opacity: .75 });
+    const railLen = TOTAL * Math.hypot(RUNG, DEPTH);
+    const rails = [-1.8, 1.8].map(x => {
+      const r = new THREE.Mesh(new THREE.BoxGeometry(.26, railLen, .26), railMat);
+      r.position.set(x, 0, 9 - TOTAL * DEPTH / 2);
+      r.rotation.x = -Math.atan2(DEPTH, RUNG);
+      group.add(r); return r;
+    });
+
+    // dust
+    const N = 420, pos = new Float32Array(N * 3);
+    for (let i = 0; i < N; i++) { pos[i*3] = (Math.random()-.5)*68; pos[i*3+1] = Math.random()*34-6; pos[i*3+2] = (Math.random()-.5)*58; }
+    const dust = new THREE.Points(
+      new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(pos, 3)),
+      new THREE.PointsMaterial({ color: 0xa7b2e0, size: .085, transparent: true, opacity: .5, depthWrite: false })
+    );
+    scene.add(dust);
+
+    // destination markers
+    const marks = curves.map((c, r) => {
+      const m = new THREE.Mesh(new THREE.SphereGeometry(.52, 24, 24),
+        new THREE.MeshStandardMaterial({ color: tints[r], emissive: tints[r], emissiveIntensity: 1.3, roughness: .2 }));
+      m.position.copy(c.getPointAt(1)); m.scale.setScalar(0); group.add(m); return m;
+    });
+
+    const ease = t => t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t+2, 3)/2;
+    const lerp = (a, b, t) => a + (b - a) * t;
+    let prog = 0, target = 0, px = 0, py = 0;
+
+    const readScroll = () => {
+      const r = stage.getBoundingClientRect();
+      const span = r.height - innerHeight;
+      target = span > 0 ? Math.min(1, Math.max(0, -r.top / span)) : 0;
+    };
+    addEventListener('scroll', readScroll, { passive: true }); readScroll(); prog = target;
+
+    addEventListener('pointermove', e => { px = (e.clientX / innerWidth - .5); py = (e.clientY / innerHeight - .5); }, { passive: true });
+
+    let wide = innerWidth >= 900;
+    const onResize = () => {
+      wide = innerWidth >= 900;
+      renderer.setSize(innerWidth, innerHeight, false);
+      camera.aspect = innerWidth / innerHeight;
+      camera.fov = wide ? 42 : 56;
+      camera.updateProjectionMatrix();
+      readScroll();
+    };
+    onResize();
+    addEventListener('resize', onResize, { passive: true });
+
+    let raf = 0, visible = true;
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { threshold: 0 }).observe(stage);
+
+    function frame(ms) {
+      raf = requestAnimationFrame(frame);
+      if (!visible) return;
+      const time = ms * .001;
+      prog = lerp(prog, target, .075);
+      const e = ease(prog);
+
+      slabs.forEach(s => {
+        const d = s.userData;
+        // the three routes peel away one after another, far rungs first
+        const k = ease(Math.min(1, Math.max(0, (e - d.r * .07 - (1 - d.t) * .16) / .6)));
+        s.position.lerpVectors(d.closed, d.open, k);
+        s.position.y += Math.sin(time * .75 + d.wob) * .08 * k;
+        s.quaternion.slerpQuaternions(qFlat, d.qOpen, k);     // level rung → path tangent
+        s.material.color.lerpColors(pale, d.tint, k);          // gains its route's colour as it leaves
+        s.scale.setScalar(lerp(1, .88, k));
+      });
+
+      rails.forEach(r => { r.scale.y = Math.max(.001, 1 - e * 1.6); r.material.opacity = .75 * Math.max(0, 1 - e * 2.2); });
+      marks.forEach((m, i) => {
+        const s = Math.max(0, (e - .55 - i * .07) / .3);
+        m.scale.setScalar(Math.min(1, s) * (1 + Math.sin(time * 2 + i) * .07));
+      });
+
+      group.rotation.y = lerp(-.52, .26, e) + px * .14;
+      group.position.x = lerp(wide ? 4.6 : 0, wide ? 1.2 : 0, e);
+      dust.rotation.y = time * .012;
+
+      camera.position.x = lerp(-2.5, 3.2, e) + px * 2.2;
+      camera.position.y = lerp(7.5, 12.5, e) - py * 1.6;
+      camera.position.z = lerp(24, 33, e);
+      camera.lookAt(lerp(wide ? 4.2 : 0, wide ? 1 : 0, e), lerp(1.2, 4.5, e), lerp(-1, -6, e));
+
+      renderer.render(scene, camera);
+    }
+    raf = requestAnimationFrame(frame);
+    addEventListener('pagehide', () => cancelAnimationFrame(raf));
+
+    poster.classList.add('gone');
+  } catch (err) {
+    poster.classList.remove('gone');   // keep the SVG if three.js fails to load
+  }
+}
+</script>
 </body>
 </html>
