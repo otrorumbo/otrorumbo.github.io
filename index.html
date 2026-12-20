@@ -14,7 +14,7 @@
 <meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070B1F">
-<meta name="claude:search" content="Landing page de un programa de mentoría de carrera para profesionales multidisciplinarios con trayectorias no lineales. Hero en 3D con WebGL donde una escalera se desarma en tres caminos conforme avanza el scroll. Presenta el Método 4D de 4 sesiones, credenciales del mentor, lo que te llevas y un piloto gratuito para los primeros 5 registros, con un formulario que arma un mensaje de WhatsApp y un aviso de privacidad. Diseño oscuro en azul cobalto con acento coral.">
+<meta name="claude:search" content="Landing page de un programa de mentoría de carrera para profesionales multidisciplinarios con trayectorias no lineales. Hero en 3D con WebGL donde una escalera se desarma en tres caminos conforme avanza el scroll. Presenta el Método 4D de 4 sesiones, credenciales del mentor, lo que te llevas y un piloto gratuito para los primeros 5 registros, con una llamada de 30 minutos en Google Calendar como paso principal, contacto por WhatsApp y un aviso de privacidad. Diseño oscuro en azul cobalto con acento coral.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3fc4'/%3E%3Cpath d='M20 56V22M36 56V22' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M20 47h16M20 37h16M20 27h16' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M36 22c0-8 6-12 14-12' fill='none' stroke='%23ff6a3d' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='51' cy='10' r='5' fill='%23ff6a3d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -220,6 +220,15 @@ body.ready .hero-cta{opacity:1;transform:none}
 .cal small{font-size:14.5px;color:var(--soft)}
 .contact{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:20px;font-size:15.5px;color:var(--soft)}
 .contact a{font-weight:600;color:var(--sky);text-underline-offset:4px}
+.steps{list-style:none;margin:0;padding:clamp(24px,3.6vw,38px);display:grid;gap:26px;
+  background:rgba(18,26,58,.72);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:26px}
+.steps li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:18px;align-items:start}
+.steps b{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:900 18px Archivo,sans-serif;
+  border:1.5px solid var(--cor);color:var(--cor)}
+.steps li:nth-child(3) b{background:var(--cor);color:#1A0A03}
+.steps h3{margin:.2em 0 .35em}
+.steps p{margin:0;color:var(--soft);font-size:16px}
+.steps .note{display:block;border-top:1px solid var(--line);padding-top:20px;font-size:14.5px;color:var(--soft)}
 form{background:rgba(18,26,58,.72);backdrop-filter:blur(14px);border:1px solid var(--line);
   border-radius:26px;padding:clamp(24px,3.6vw,38px);display:grid;gap:18px}
 label{font-weight:600;font-size:14.5px;display:grid;gap:8px;color:var(--sky)}
@@ -290,7 +299,7 @@ footer .wrap{display:grid;gap:26px}
 
 <nav id="nav"><div class="wrap">
 <a class="brand" href="#top" aria-label="Otro Rumbo, inicio"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3fc4"/><path d="M20 56V22M36 56V22" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M20 47h16M20 37h16M20 27h16" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M36 22c0-8 6-12 14-12" fill="none" stroke="#ff6a3d" stroke-width="5" stroke-linecap="round"/><circle cx="51" cy="10" r="5" fill="#ff6a3d"/></svg><span><em>Otro</em> Rumbo</span></a>
-<a class="lk" href="#metodo">Método</a><a class="lk" href="#quien">Quién soy</a><a class="lk" href="#para-quien">¿Es para ti?</a><a class="lk" href="#preguntas">Preguntas</a><a class="btn" href="#aplica">Aplicar</a>
+<a class="lk" href="#metodo">Método</a><a class="lk" href="#quien">Quién soy</a><a class="lk" href="#para-quien">¿Es para ti?</a><a class="lk" href="#preguntas">Preguntas</a><a class="btn" href="#aplica">Agendar llamada</a>
 </div></nav>
 
 <!-- ============ STAGE: sticky 3D + hero + chapters ============ -->
@@ -324,7 +333,7 @@ footer .wrap{display:grid;gap:26px}
         </h1>
         <p class="hero-sub">Es un camino que puedes diseñar. En 4 sesiones conviertes tu trayectoria dispersa en tres opciones claras y un plan de 90 días para probar una.</p>
         <div class="hero-cta">
-          <a class="btn" href="#aplica">Aparta tu lugar</a>
+          <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3qNK9dWXYYJ-rYXij6WQADw7EE7ucjexchFHDDFL1GJK693zkqMs2tqHxYD9QIvL3uLCg5lwHQ" target="_blank" rel="noopener">Agenda tu llamada gratis</a>
           <a class="btn line" href="#metodo">Ver el método</a>
         </div>
       </div>
@@ -465,35 +474,17 @@ footer .wrap{display:grid;gap:26px}
       <p class="eyebrow">Aparta tu lugar</p>
       <h2>Solo 5 lugares,<br>por orden de registro</h2>
       <div class="seats" aria-label="5 lugares disponibles"><span class="open">1</span><span class="open">2</span><span class="open">3</span><span class="open">4</span><span class="open">5</span></div>
-      <p>El piloto es gratis para las primeras 5 personas que se registren. A cambio te pido feedback honesto y medir tu claridad antes y después.</p>
-      <p>Son dos pasos: llena el formulario y agenda una llamada de 30 minutos en mi calendario para ver si el programa encaja contigo. Te confirmo tu lugar después de la llamada. Si ya se llenó, quedas en lista de espera para la siguiente generación.</p>
-      <p class="cal"><a class="btn line" id="agenda" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3qNK9dWXYYJ-rYXij6WQADw7EE7ucjexchFHDDFL1GJK693zkqMs2tqHxYD9QIvL3uLCg5lwHQ" target="_blank" rel="noopener">Agenda tu llamada de 30 min</a><small>Por Google Meet · eliges el horario que te acomode</small></p>
-      <p class="contact">¿Dudas antes de aplicar? <a href="https://wa.me/522215656238?text=Hola%20Oscar%2C%20vi%20la%20p%C3%A1gina%20de%20Otro%20Rumbo%20y%20tengo%20una%20pregunta%20sobre%20el%20piloto." target="_blank" rel="noopener">Escríbeme por WhatsApp</a></p>
+      <p class="lead">El piloto es gratis para las primeras 5 personas. Empieza con una llamada de 30 minutos para conocernos y ver si el programa encaja contigo.</p>
+      <p class="cal"><a class="btn" id="agenda" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3qNK9dWXYYJ-rYXij6WQADw7EE7ucjexchFHDDFL1GJK693zkqMs2tqHxYD9QIvL3uLCg5lwHQ" target="_blank" rel="noopener">Agenda tu llamada gratis</a><small>30 min por Google Meet · eliges el horario</small></p>
+      <p class="contact">¿Prefieres escribir primero? <a href="https://wa.me/522215656238?text=Hola%20Oscar%2C%20vi%20la%20p%C3%A1gina%20de%20Otro%20Rumbo%20y%20tengo%20una%20pregunta%20sobre%20el%20piloto." target="_blank" rel="noopener">Escríbeme por WhatsApp</a></p>
+      <p class="contact" style="font-size:13.5px;margin-top:10px">Al agendar aceptas el <a href="privacidad.html">aviso de privacidad</a>.</p>
     </div>
-    <form id="f" novalidate class="rv">
-      <label for="nombre">Tu nombre<input id="nombre" name="nombre" autocomplete="name" required placeholder="Nombre y apellido"></label>
-      <label for="correo">Correo<input id="correo" name="correo" type="email" autocomplete="email" inputmode="email" placeholder="tu@correo.com"></label>
-      <label for="pais">País y ciudad<input id="pais" name="pais" autocomplete="country-name" placeholder="p. ej. México, CDMX"></label>
-      <label for="perfil">¿Qué describe mejor tu momento?
-      <select id="perfil" name="perfil">
-        <option>Tengo varios intereses y no sé cuál priorizar</option>
-        <option>Quiero cambiar de área o industria</option>
-        <option>Estoy por terminar estudios y no sé qué sigue</option>
-        <option>Quiero emprender sin perder mi carrera</option>
-        <option>Otro</option>
-      </select></label>
-      <label for="freno">¿Qué decisión de carrera quieres resolver?<textarea id="freno" name="freno" placeholder="En una o dos frases"></textarea></label>
-      <label for="origen">¿Cómo te enteraste de Otro Rumbo?
-      <select id="origen" name="origen">
-        <option>LinkedIn</option>
-        <option>Me lo recomendaron</option>
-        <option>Instagram u otra red</option>
-        <option>Otro</option>
-      </select></label>
-      <label class="ck" for="acepto"><input type="checkbox" id="acepto" name="acepto"><span>Leí y acepto el <a href="privacidad.html" target="_blank" rel="noopener">aviso de privacidad y los términos</a>.</span></label>
-      <button class="btn" type="submit" id="send">Quiero mi lugar</button>
-      <div id="ok" role="status"></div>
-    </form>
+    <ol class="steps rv" id="pasos">
+      <li><b>1</b><div><h3>Agendas tu llamada</h3><p>Eliges el horario que te acomode y me cuentas en una frase qué decisión de carrera quieres resolver.</p></div></li>
+      <li><b>2</b><div><h3>Platicamos 30 minutos</h3><p>Conozco tu trayectoria, te comparto una primera lectura y vemos juntos si el Método 4D es para ti. Sin presión: si no encaja, te lo digo.</p></div></li>
+      <li><b>3</b><div><h3>Confirmas tu lugar</h3><p>Si encaja, apartamos tus 4 sesiones semanales. Solo te pido compromiso con las 4 y feedback honesto al final.</p></div></li>
+      <li class="note">Si ya se llenaron los 5 lugares, quedas en lista de espera para la siguiente generación.</li>
+    </ol>
   </div>
 </div>
 </section>
@@ -504,6 +495,7 @@ footer .wrap{display:grid;gap:26px}
   <p class="eyebrow rv">Preguntas frecuentes</p>
   <h2 class="rv">Lo que suelen<br>preguntarme</h2>
   <div class="faq rv">
+    <details><summary>¿Qué pasa en la llamada de 30 minutos?</summary><p>Me cuentas tu trayectoria y la decisión que quieres resolver. Te doy una primera lectura de tu caso y te explico cómo trabajaríamos. Al final decidimos juntos si el piloto es para ti. No es una llamada de ventas: si no encaja, te lo digo y te recomiendo por dónde empezar.</p></details>
     <details><summary>¿De verdad es gratis?</summary><p>Sí, para los primeros 5 registros. Después el programa tendrá precio, y las personas del piloto me ayudarán a definirlo.</p></details>
     <details><summary>¿Cuánto tiempo necesito?</summary><p>Unas 5 horas en total: 4 sesiones de 60 a 75 minutos, una por semana, más pequeños ejercicios entre sesiones.</p></details>
     <details><summary>¿Es terapia?</summary><p>No. Es mentoría de carrera con un método estructurado. Si aparece ansiedad o depresión, te recomendaré buscar a un profesional de salud mental.</p></details>
@@ -533,36 +525,9 @@ footer .wrap{display:grid;gap:26px}
 <!-- ============ form + ui ============ -->
 <script>
 {
-  const WA = "522215656238"; // WhatsApp Business (+52 221 565 6238)
-  const f = document.getElementById('f'), ok = document.getElementById('ok');
-  const fab = document.querySelector('.wa');
-  if (fab && 'IntersectionObserver' in window) new IntersectionObserver(([e]) => fab.classList.toggle('off', e.isIntersecting), { threshold: .15 }).observe(f);
-  const say = t => { ok.className = 'on'; ok.textContent = t; };
-  f.addEventListener('submit', async e => {
-    e.preventDefault();
-    const n = f.nombre.value.trim();
-    if (!n) { f.nombre.focus(); say('Escribe tu nombre para continuar.'); return; }
-    if (!f.acepto.checked) { f.acepto.focus(); say('Para continuar, acepta el aviso de privacidad.'); return; }
-    const mail = f.correo.value.trim();
-    if (mail && !f.correo.checkValidity()) { f.correo.focus(); say('Revisa tu correo, parece incompleto.'); return; }
-    const txt = `Hola Oscar, soy ${n}. Quiero un lugar en el piloto de Otro Rumbo.\nCorreo: ${mail || '—'}\nPaís y ciudad: ${f.pais.value.trim() || '—'}\nMi momento: ${f.perfil.value}\nLo que quiero resolver: ${f.freno.value.trim() || '—'}\nMe enteré por: ${f.origen.value}`;
-    if (WA) {
-      const a = document.createElement('a');
-      a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt);
-      a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Abrir WhatsApp con tu mensaje';
-      say('Listo. Si WhatsApp no se abrió solo: ');
-      ok.append(a);
-      a.click();
-    } else {
-      let copied = false;
-      try { await navigator.clipboard.writeText(txt); copied = true; } catch (_) {}
-      say(copied ? 'Copié tu mensaje. Pégalo en un mensaje directo a Oscar por LinkedIn:' : 'Copia este mensaje y envíaselo a Oscar por LinkedIn:');
-      const p = document.createElement('p'); p.id = 'msg'; p.textContent = txt; ok.append(p);
-    }
-    const c = document.getElementById('agenda').cloneNode(true);
-    c.removeAttribute('id'); c.className = 'btn'; c.textContent = 'Paso 2: agenda tu llamada';
-    ok.append(c);
-  });
+  // the booking call is the conversion: hide the floating WhatsApp button while the booking block is on screen
+  const fab = document.querySelector('.wa'), apply = document.getElementById('aplica');
+  if (fab && apply && 'IntersectionObserver' in window) new IntersectionObserver(([e]) => fab.classList.toggle('off', e.isIntersecting), { threshold: .25 }).observe(apply);
 
   // nav background + hero hands over to the chapters
   const nav = document.getElementById('nav');
